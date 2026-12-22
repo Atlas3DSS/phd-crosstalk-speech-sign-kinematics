@@ -43,10 +43,12 @@ FORBIDDEN_STYLE = [
     r"This isn't .+ — it's ",
     r"And here's the kicker:",
     r"Sounds obvious, right\?",
+    r"\bwalk(?:ing|ed|s)?\s+(?:the\s+|our\s+)?(?:4|four\s+)?dogs?\b",
+    r"\b(?:4|four|two|three|cross)[\s-]+dogs?\b",
 ]
 EXPECTED_M97 = (
-    "We only ever walk dogs over moderns. We learn from the past. We thank the present. "
-    "And we break them upon the truths learned by our ancestors."
+    "We stress-test contemporary systems directly. We learn from the past. We thank the present. "
+    "And we break apparent compactness upon surviving foundational theorems."
 )
 
 def word_count(text: str) -> int:
@@ -334,12 +336,13 @@ def main() -> int:
                 target = (p.parent / href).resolve()
                 if not target.exists():
                     errors.append(f"BROKEN_LINK: {rel} -> {href}")
-            for sp in FORBIDDEN_STYLE:
-                if re.search(sp, txt):
-                    style_violations += 1
-                    errors.append(f"STYLE_VIOLATION ({sp}) in {rel}")
             if re.search(r"\bfail(?:ed|ing|s)?\s+`?0/\d+", txt, re.I):
                 errors.append(f"AMBIGUOUS_ZERO_OF_N_FAIL_PHRASE in {rel}")
+        if p.suffix in (".md", ".json"):
+            for sp in FORBIDDEN_STYLE:
+                if re.search(sp, txt, flags=re.IGNORECASE):
+                    style_violations += 1
+                    errors.append(f"STYLE_VIOLATION ({sp}) in {rel}")
         if p.name != "verify_response.py":
             for fp in FORBIDDEN_PATTERNS:
                 if re.search(fp, txt, re.I):

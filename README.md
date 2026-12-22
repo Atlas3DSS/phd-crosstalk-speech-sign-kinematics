@@ -2,13 +2,13 @@
 
 **Repo:** `Atlas3DSS/phd-crosstalk-speech-sign-kinematics` · **License:** [MITNC-1.0](LICENSE) · **Ledger:** `NG-REC-01..76` -> `NG-REC-77..92` · **`certifies_zero_unknowns: false`**
 
-## Attention-Window Summary (122 words)
+## Attention-Window Summary (123 words)
 
-This public scholarly crosstalk hub walks the four Dogs across the open global doctoral literature intersecting dynamic speech physics (VISC, Silent-Center, EMA articulatory phonology), 5-parameter sign language phonology and gaze (Auslan, Kata Kolok, OGS, NGT, BSL/LSF), Riemannian 3D video motion manifolds, 2D Egyptian and Classic Mayan spatial scripts, quantitative Laban dance kinematics, the 1894-1930 early-film horizon, and 1-bit Phoropter/LDDMM control. A 6-API sweep (1,293 raw records, 1,159 distinct normalized titles, zero WAF bypasses) yields 303 historical probe records (28/303 reconciled dual-bridge matches) -> <=275 unverified candidates after 28 quarantines (109 historical G0 labels, 53 bot-gated), from which 19 title-page-verified PhDs (5,910 pages) are audited across 24 blind cross-provider panels alongside RTX 3090 W10-12 and W10-12B silicon.
+This public scholarly crosstalk hub stress-tests the four coupled stages across the open global doctoral literature intersecting dynamic speech physics (VISC, Silent-Center, EMA articulatory phonology), 5-parameter sign language phonology and gaze (Auslan, Kata Kolok, OGS, NGT, BSL/LSF), Riemannian 3D video motion manifolds, 2D Egyptian and Classic Mayan spatial scripts, quantitative Laban dance kinematics, the 1894-1930 early-film horizon, and 1-bit Phoropter/LDDMM control. A 6-API sweep (1,293 raw records, 1,159 distinct normalized titles, zero WAF bypasses) yields 303 historical probe records (28/303 reconciled dual-bridge matches) -> <=275 unverified candidates after 28 quarantines (109 historical G0 labels, 53 bot-gated), from which 19 title-page-verified PhDs (5,910 pages) are audited across 24 blind cross-provider panels alongside RTX 3090 W10-12 and W10-12B silicon.
 
 ## Contestable Discourse Anchor (`M97`) & Community Sovereignty (`BRINE-002`)
 
-> `We only ever walk dogs over moderns. We learn from the past. We thank the present. And we break them upon the truths learned by our ancestors.`
+> `We stress-test contemporary systems directly. We learn from the past. We thank the present. And we break apparent compactness upon surviving foundational theorems.`
 
 - **`M97` Anti-Chronocentrism (`S=0`):** Neither pre-2009 ancestors nor modern PhDs (`1993–2025`) nor Atlas's own live silicon receive automatic privilege; every claim faces symmetric pre-registered falsification gates (`U1-U5`).
 - **`BRINE-002` Sovereignty & Zero Private Contact:** Strictly public open-access dissertations, public-domain archival bibliography, and public `LibriTTS-R`/Klatt silicon ONLY. Zero third-party PDFs are redistributed; zero non-public or sacred recordings are scraped; zero private clinical or Auslan logs were touched. Physical kinematics, acoustics, and gaze statistics stay strictly on the **Floor** while Deaf, Indigenous, and living dance communities hold sovereign authority over cultural interpretive **Roofs**.

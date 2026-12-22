@@ -8,7 +8,7 @@
   4. **Andrea Lackner** (thesis date `2013`, Univ. of Graz; supervisors Bernhard Hurch & Ronnie B. Wilbur; `415` pp.) — *Linguistic functions of head and body movements in Austrian Sign Language (ÖGS): A corpus-based analysis* ([Public Repository](https://unipub.uni-graz.at/obvugrhs/content/titleinfo/233592/full.pdf))
   5. **Gineke Anna Ten Holt** (defense date `23 June 2010`, TU Delft; supervisors Marcel J.T. Reinders & Huib de Ridder; committee incl. Karen Emmorey & Jan J. Koenderink; `208` pp.) — *Automatic Sign Language Recognition Inspired by Human Sign Perception* ([Public Repository](https://repository.tudelft.nl/file/File_32e9b9c7-c486-4c6e-9db3-0b38e2b115b7))
   6. **Hannah Bull** (defense date `27 Feb 2023`, Univ. Paris-Saclay; supervisors Michèle Gouiffès & Annelies Braffort; `173` pp.) — *Learning Sign Language from Subtitles* ([Public Repository](https://theses.hal.science/tel-04055873/document))
-- **M97 Contestable Discourse Anchor:** `We only ever walk dogs over moderns. We learn from the past. We thank the present. And we break them upon the truths learned by our ancestors.`
+- **M97 Contestable Discourse Anchor:** `We stress-test contemporary systems directly. We learn from the past. We thank the present. And we break apparent compactness upon surviving foundational theorems.`
 - **BRINE-002 Guardrail:** Strictly public open-access dissertations and public corpus metadata ONLY; zero contact with private clinical/Auslan logs; pose/motion/gaze statistics are Floor-only while Deaf and Indigenous communities hold sovereign interpretive authority over Roofs.
 - **Inherited Nogoods:** `NG-REC-01..80` · **New Unit Nogoods:** `NG-REC-81..84` · **`certifies_zero_unknowns: false`**
 

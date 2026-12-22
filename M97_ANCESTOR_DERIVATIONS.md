@@ -8,7 +8,7 @@ This document anchors Track C's M97 symmetric anti-chronocentrism rule and publi
 
 ## 1. Mandatory `M97` Contestable Discourse Anchor
 
-> `We only ever walk dogs over moderns. We learn from the past. We thank the present. And we break them upon the truths learned by our ancestors.`
+> `We stress-test contemporary systems directly. We learn from the past. We thank the present. And we break apparent compactness upon surviving foundational theorems.`
 
 - **Symmetric `S=0` Anti-Chronocentrism:** Historical priority confers zero automatic evidentiary immunity, and modern neural benchmarks confer zero automatic superiority over pre-2009 structural proofs. Both pre-2009 lineages and modern dissertations (`1993–2025`), alongside Atlas's own `W10-12`/`W10-12B` silicon and `quotient-manifold-bridges` ledgers, face identical pre-registered falsification gates.
 - **`G05` Attribution & `BRINE-002` Sovereignty:** Every external construct belongs strictly to its originators. Deaf, Indigenous, and living dance communities hold sovereign authority over cultural interpretive Roofs.

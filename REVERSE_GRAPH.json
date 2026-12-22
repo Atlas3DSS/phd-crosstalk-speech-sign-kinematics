@@ -1,0 +1,128 @@
+{
+  "schema": "atlas_phd_crosstalk_domain_reverse_graph/v1",
+  "domain": "speech-sign-kinematics",
+  "hub_repo": "https://github.com/Atlas3DSS/phd-crosstalk-speech-sign-kinematics",
+  "companion_repos": [
+    "https://github.com/Atlas3DSS/monkey-primer-on-counterfactual-reality",
+    "https://github.com/Atlas3DSS/atlas-falsification-ledger",
+    "https://github.com/Atlas3DSS/local-tangent-procrustes-hub",
+    "https://github.com/Atlas3DSS/quotient-manifold-bridges"
+  ],
+  "unit_directories": [
+    "units/U1-speech-visc-and-articulatory-kinematics",
+    "units/U2-sign-phonology-auslan-and-gaze",
+    "units/U3-video-manifolds-and-spatial-scripts",
+    "units/U4-dance-kinematics-early-film-and-phoropter-control"
+  ],
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "All 20 Stage-0 falsification gates (U1-U5 across SSK-001..SSK-004) remain pre-registered and unexecuted beyond sealed W10-12 and W10-12B audio silicon; M_0 = 1.0.",
+  "binding_layer_attn_limits": {
+    "L0_elevator_max_words": 280,
+    "L1_to_L5_attn_strip_words": [
+      70,
+      140
+    ],
+    "essay_max_words": 1500,
+    "essay_attn_strip_words": [
+      70,
+      140
+    ],
+    "leaf_max_words": 500
+  },
+  "recursive_nogoods_baseline": "NG-REC-01..76",
+  "new_nogoods_range": "NG-REC-77..92",
+  "responses": [
+    {
+      "response_id": "SSK-001",
+      "bridge": "B1",
+      "title": "Dynamic Speech, VISC, Silent-Center & Articulatory Kinematics",
+      "path": "units/U1-speech-visc-and-articulatory-kinematics",
+      "digest": "units/U1-speech-visc-and-articulatory-kinematics/digest.json",
+      "preregistration": "units/U1-speech-visc-and-articulatory-kinematics/prereg/PREREG_SSK001_SPEECH_VISC_DELTA.json",
+      "new_nogoods": [
+        "NG-REC-77",
+        "NG-REC-78",
+        "NG-REC-79",
+        "NG-REC-80"
+      ],
+      "reverse_slider": [
+        "units/U1-speech-visc-and-articulatory-kinematics/layers/L5_primary_proofs.md",
+        "units/U1-speech-visc-and-articulatory-kinematics/layers/L4_kaggle_pvf_gutenberg_bridge.md",
+        "units/U1-speech-visc-and-articulatory-kinematics/layers/L3_adversarial_conflict_board.md",
+        "units/U1-speech-visc-and-articulatory-kinematics/layers/L2_literature_crosswalk.md",
+        "units/U1-speech-visc-and-articulatory-kinematics/layers/L1_speech_visc_slide_box.md",
+        "units/U1-speech-visc-and-articulatory-kinematics/layers/L0_elevator.md",
+        "README.md"
+      ]
+    },
+    {
+      "response_id": "SSK-002",
+      "bridge": "B2+B3F",
+      "title": "Sign Language Phonology, Auslan, Kata Kolok, \u00d6GS, NGT, BSL/LSF & Gaze",
+      "path": "units/U2-sign-phonology-auslan-and-gaze",
+      "digest": "units/U2-sign-phonology-auslan-and-gaze/digest.json",
+      "preregistration": "units/U2-sign-phonology-auslan-and-gaze/prereg/PREREG_SSK002_SIGN_GAZE_DELTA.json",
+      "new_nogoods": [
+        "NG-REC-81",
+        "NG-REC-82",
+        "NG-REC-83",
+        "NG-REC-84"
+      ],
+      "reverse_slider": [
+        "units/U2-sign-phonology-auslan-and-gaze/layers/L5_primary_proofs.md",
+        "units/U2-sign-phonology-auslan-and-gaze/layers/L4_kaggle_pvf_gutenberg_bridge.md",
+        "units/U2-sign-phonology-auslan-and-gaze/layers/L3_adversarial_conflict_board.md",
+        "units/U2-sign-phonology-auslan-and-gaze/layers/L2_literature_crosswalk.md",
+        "units/U2-sign-phonology-auslan-and-gaze/layers/L1_sign_gaze_slide_box.md",
+        "units/U2-sign-phonology-auslan-and-gaze/layers/L0_elevator.md",
+        "README.md"
+      ]
+    },
+    {
+      "response_id": "SSK-003",
+      "bridge": "B3A+B3B",
+      "title": "Video Manifold Trajectories (SO(3)/Grassmann/SPD/Hyperbolic) & 2D Spatial Scripts",
+      "path": "units/U3-video-manifolds-and-spatial-scripts",
+      "digest": "units/U3-video-manifolds-and-spatial-scripts/digest.json",
+      "preregistration": "units/U3-video-manifolds-and-spatial-scripts/prereg/PREREG_SSK003_VIDEO_SCRIPT_DELTA.json",
+      "new_nogoods": [
+        "NG-REC-85",
+        "NG-REC-86",
+        "NG-REC-87",
+        "NG-REC-88"
+      ],
+      "reverse_slider": [
+        "units/U3-video-manifolds-and-spatial-scripts/layers/L5_primary_proofs.md",
+        "units/U3-video-manifolds-and-spatial-scripts/layers/L4_kaggle_pvf_gutenberg_bridge.md",
+        "units/U3-video-manifolds-and-spatial-scripts/layers/L3_adversarial_conflict_board.md",
+        "units/U3-video-manifolds-and-spatial-scripts/layers/L2_literature_crosswalk.md",
+        "units/U3-video-manifolds-and-spatial-scripts/layers/L1_video_script_slide_box.md",
+        "units/U3-video-manifolds-and-spatial-scripts/layers/L0_elevator.md",
+        "README.md"
+      ]
+    },
+    {
+      "response_id": "SSK-004",
+      "bridge": "B3C+B3D+B3E+B3G",
+      "title": "Dance LMA, Expressive Raqs Sharqi, Early-Film Horizon & Phoropter/LDDMM Control",
+      "path": "units/U4-dance-kinematics-early-film-and-phoropter-control",
+      "digest": "units/U4-dance-kinematics-early-film-and-phoropter-control/digest.json",
+      "preregistration": "units/U4-dance-kinematics-early-film-and-phoropter-control/prereg/PREREG_SSK004_DANCE_PHOROPTER_DELTA.json",
+      "new_nogoods": [
+        "NG-REC-89",
+        "NG-REC-90",
+        "NG-REC-91",
+        "NG-REC-92"
+      ],
+      "reverse_slider": [
+        "units/U4-dance-kinematics-early-film-and-phoropter-control/layers/L5_primary_proofs.md",
+        "units/U4-dance-kinematics-early-film-and-phoropter-control/layers/L4_kaggle_pvf_gutenberg_bridge.md",
+        "units/U4-dance-kinematics-early-film-and-phoropter-control/layers/L3_adversarial_conflict_board.md",
+        "units/U4-dance-kinematics-early-film-and-phoropter-control/layers/L2_literature_crosswalk.md",
+        "units/U4-dance-kinematics-early-film-and-phoropter-control/layers/L1_dance_phoropter_slide_box.md",
+        "units/U4-dance-kinematics-early-film-and-phoropter-control/layers/L0_elevator.md",
+        "README.md"
+      ]
+    }
+  ]
+}

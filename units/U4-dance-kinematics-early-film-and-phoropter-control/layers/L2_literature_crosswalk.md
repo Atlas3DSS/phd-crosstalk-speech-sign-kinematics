@@ -1,0 +1,24 @@
+# L2 Literature & Pre-2009 Ancestor Crosswalk (`SSK-004`)
+
+**Links:** [L1 Slide Box](L1_dance_phoropter_slide_box.md) · [L3 Conflict Board](L3_adversarial_conflict_board.md) · [M97 Ancestor Matrix](../../../M97_ANCESTOR_DERIVATIONS.md)
+
+## Attention-Window Summary (103 words)
+
+This crosswalk audits all five SSK-004 frozen PDFs (1,252 pages across Truong 2016, Lo Iacono 2019, Chen 2022, Karle 2024, and Francois 2023) plus the public-domain 1894-1930 early-film archival lineage against ten pre-2009 kinematic, psychophysical, and geometric traditions. True citations hit Laban (2/5: Truong 100 raw / 24 true, Lo Iacono 46 raw / 9 true), Bradley-Terry (2/5: Chen, Karle), Dupuis-Grenander-Miller LDDMM (1/5: Francois), Boas (1/5: Lo Iacono), and Riemann (2/5: Chen, Francois; 'Riemannian sum' in Karle excluded as homonym), while Eshkol-Wachman/Benesh/Lomax/Haddon, the entire Phoropter/2AFC/QUEST/Equitz-Cover lineage, Yarbus gaze, and Blackwell-Ville are 0/5.
+
+| Strand | Pre-2009 Ancestor Lineage | Exact Verified Hits Across `SSK-004` (`5` PDFs) | Crosswalk Finding & Homonym Disambiguation |
+|---|---|---|---|
+| **1. Movement Notation** | Laban (`1928`), Benesh (`1956`), Eshkol & Wachman (`1958`) | **2/5 true** (`Laban`: `Truong` `100` hits, `Lo Iacono` `46` hits; **`Benesh` & `Eshkol–Wachman = 0/5`**) | Laban Effort/Shape dominates both Kinect gesture coding and dance ethnography; Benesh and Eshkol-Wachman are absent from all `19` frozen PhDs. |
+| **2. Early Film & Choreometrics (`B3D`)** | Edison (`1894` Kinetoscope), Haddon (`1898` Torres Strait), Curtis (`1914`), Boas (`1930` Kwakwaka'wakw), Lomax (`1968, 1976`) | **1/5 lexical proxy** (`Lo Iacono` pp. 53–54 cites Franz Boas's anthropology, NOT `1930` film; `Lo Iacono` pp. 196, 402 ALSO expressly cites **Edison & Hendricks `1895`, *Princess Ali*, Library of Congress**; **`Haddon`, `Lomax`, `Curtis = 0/5`**) | **`0` retained `B3D`-query records** (`68` raw normalized `B3D` titles, `0` retained in our 6-API sweep; distinct from external works like Sykes `2023` p. 19 on *Carmencita* `1894`); public-domain archival bibliography logged in `Essay II` under `BRINE-002`. |
+| **3. Pairwise Ranking (`B3G`)** | Bradley & Terry (`1952`), Luce (`1959`) | **2/5 lexical proxy** (`Chen`, `Karlé`) | Anchors 1-bit pairwise comparison minimax theory (`Chen` Eq. 2.11–2.12) and dynamic nonparametric `SST` (`Karlé` p. 22). |
+| **4. Diffeomorphic LDDMM (`B3G`)** | Grenander (`1993`), Dupuis, Grenander & Miller (`1998`) | **1/5 lexical proxy** (`François`: `150` LDDMM, `9` Grenander, `5` Dupuis; jury incl. `A. Trouvé`) | Documents the glioblastoma toy deformation-orbit mismatch (`p. 150`). |
+| **5. Phoropter & 1-Bit Stepping (`B3G`)** | Helmholtz (`1851`), Rekoss (`1852`), Fechner (`1860`), Jackson (`1887`), Zernike (`1934`), Bennett (`1948`), Dixon & Mood (`1948`), Horstein (`1963`), Burnashev–Zigangirov (`1974`), Watson & Pelli (`1983` QUEST), Equitz & Cover (`1991`) | **0/5 lexical proxy** (**`0/19`** across entire hub; proxy covers `Helmholtz/Rekoss/Fechner/Zernike/Horstein/Burnashev/Zigangirov/Pelli/Equitz`; `Phoropter/2AFC/QUEST` absent from regex) | Complete disciplinary divorce between optical/psychophysical 1-bit stepping and modern statistical ranking/ML (`Chen`/`Karlé`/`François`). |
+| **6. Riemannian & Tangent Geometry** | Riemann (`1854`), Cartan (`1923`), Schönemann (`1966`) | **2/5 true** (`Chen`, `François` `33` raw / `19` true Riemann hits; `"Riemannian sum"` in `Karlé` excluded as homonym; **`Cartan = 0/5`**) | `Karlé` uses `SO(2)` angular synchronization without Riemannian manifold transport; `François` operates on infinite-dimensional diffeomorphism groups. |
+| **7. Human Gaze Tracking (`B3F`)** | Yarbus (`1967`), Muir & Richardson (`2005`), Emmorey (`2009`), Stevens et al. (`2010` dance gaze) | **0/5 true** (`Muir-Cochrane` in `Lo Iacono` excluded as homonym!) | Zero dance eye-tracking open PhDs discovered globally (`0` in `B3F`). |
+| **8. Sign Language Phonology** | Stokoe (`1960`), Battison (`1978`), Liddell (`1980, 2003`), Brentari (`1998`) | **0/5 true** | Zero link between Brentari's path-vs-local movement hierarchy (`SSK-002`) and Truong's quantitative Laban effort/shape features. |
+| **9. Dynamic Speech VISC** | Nearey & Assmann (`1986`), Strange (`1989`), Gay (`1968`), Lindblom (`1963`) | **0/5 true** (`"strange"` in `Lo Iacono` excluded as English adjective) | Zero kinematic transfer tested between spoken formant acceleration and dance/gesture kinematics. |
+| **10. Anytime Sequential Audit** | Fisher (`1922`), Blackwell (`1951`), Ville (`1939`) | **0/5 true** (`Wiley-Blackwell` and French `"ville"` excluded as homonyms) | Neither `Chen` nor `Karlé` evaluates anytime optional-stopping Ville martingales over adaptive 1-bit pairwise queries. |
+
+## What We Cannot Say
+
+- `certifies_zero_unknowns: false`. Zero citations prove siloed bibliographies in these five frozen PDFs, not historical non-existence.

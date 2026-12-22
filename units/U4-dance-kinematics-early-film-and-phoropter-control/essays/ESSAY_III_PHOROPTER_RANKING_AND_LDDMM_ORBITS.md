@@ -1,0 +1,27 @@
+# Essay III: Phoropter 1-Bit Ranking & Diffeomorphic Orbit Breaks (`SSK-004`)
+
+**Mirrors:** Chen (`2022`), Karlé (`2024`) & François (`2023`) · **Links:** [Essay II](ESSAY_II_RAQS_SHARQI_AND_EARLY_FILM_VOID.md) · [Essay IV](ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md)
+
+## Attention-Window Summary (107 words)
+
+This essay audits Track C's control-theory and two-sided ViT=DiT mechanism—1-bit Phoropter/Rekoss-disc conditional stepping paired with diffeomorphic lens warping—through three rigorous doctoral dissertations: Pinhan Chen (2022, UChicago), Eglantine Karle (2024, Lille/INRIA), and Anton Francois (2023, Paris Cite). Together they establish three hard mathematical walls: BTL MLE achieves exp(-(1-o(1)) SNR/8) under np/(log n) -> inf and SNR -> inf with sufficient top-5 SNR > (1+eps) 2 log n (Chen); real-world data violates parametric BTL regularity, motivating nonparametric SST (Karle; Shah et al. 2016); and Francois p. 150's toy deformation-orbit mismatch motivates Constrained Metamorphosis alongside our independent bounded-Jacobian topological analysis.
+
+## 1. The 1-Bit Phoropter / Rekoss-Disc Capacity Wall (`NG-REC-91`)
+
+Consider the optometrist's detented click-wheel (**Helmholtz 1851**, **Rekoss 1852**, **Fechner 1860**, **Jackson 1887**, **Dixon & Mood 1948**, **Horstein 1963**, **Burnashev & Zigangirov 1974**, **Watson & Pelli 1983 QUEST**, **Equitz & Cover 1991**): steer a blurry downcast perceptual manifold (left of `=`, `ViT`/`M+TM`) toward an inverse-warped synthesis or microkernel tray (right of `=`, `DiT`/Chinese-typewriter tray) using only 1-bit `"1 or 2 — better or worse?"` conditional clicks.
+
+While `0/19` frozen PhDs match our optical/psychophysical lexical proxy directly, **Pinhan Chen** (thesis March `2022`, Univ. of Chicago; advisor **Chao Gao**; `270` pp.) and **Eglantine Karlé** (defense `16 May 2024`, Univ. de Lille / INRIA; supervisors **Cristian Preda** & **Hemant Tyagi**; `123` pp.) deliver the exact modern statistical theory—and its exact failure modes:
+
+1. **Minimax exponent & top-`k` phase transition (`Chen 2022` pp. 11–13, 22–23, 27–28, 33–34):** Under **`np / (log n) -> inf`**, **`kappa = O(1)`**, **`k ≍ n`** (same order, e.g., `k = n/4`), and **`SNR -> inf`**, Eq. `2.12` (p. `22`) gives a **w.h.p. upper bound** `exp(-(1 - o(1)) SNR / 8)` for Bradley–Terry–Luce (`BTL`) MLE. Theorem `2.4.3` (pp. `27–28`, worst-case under `k -> inf` and Eq. `2.19`, NOT fixed `k = 5`) shows spectral ranking **can be suboptimal in general**, whereas Fig. `2.5` and Corollary `2.5.1` (pp. `33–34`) explicitly allow equality in the two-level `kappa = Delta` regime (e.g., `k = n/4, p = 0.5, L = 1, Delta = kappa = 1`, where both achieve exact recovery w.h.p.). Separately, for `k = 5`, Theorem 2.3.2 (p. `23`) supplies the **sufficient** partial-recovery condition `SNR > (1 + eps) 2 log n`.
+2. **Real-world parametric BTL break (`Karlé 2024` pp. 22, 77, 120):** Extending ranking and `SO(2)` angular synchronization onto dynamic graphs `G(n, p(t))`, Karlé cites **Yuxin Chen et al. (`2019`, `[9]` pp. 22, 120)** on MLE regularity (and **Pinhan Chen `[8]`** at pp. 77, 120) and warns real datasets violate parametric BTL regularity, motivating nonparametric Strong Stochastic Transitivity (`SST`, **Shah et al. `2016` §2.2**: `P(i > l) >= max(P(i > j), P(j > l))`; note Karlé p. 22 prints the reversed inequality).
+3. **Idealized capacity budget vs finite-error Fano (`L4` Specimen A):** Under a uniform prior over `K = 16` discrete states on memoryless `BSC(0.85)` (`C = 0.390160` bits/click), idealized `4 / C = 10.252212` clicks, while finite zero-error is impossible and exact finite-error Fano requires **`>= 9.017483` clicks at `P_e = 0.05`** (fixed `n >= 10`; `>= 9.944999` at `P_e = 0.01`). Atlas's own control-tax receipts (`Study 1339` `82.4%` probe overhead, `Study 1253` `4.48x` `IQ2_XXS`, `WORLD_1_ALL_FALSE` `0/6`) confirm that naive feedback loops pay severe latency penalties (`U3`, `U5`).
+
+## 2. Diffeomorphic Orbit Obstruction Bounds `ViT = DiT` (`NG-REC-90`)
+
+**Anton François** (defense `23 May 2023`, Univ. Paris Cité; supervisors **Joan Alexis Glaunès** & **Pietro Gori**; jury including **Alain Trouvé**; `217` pp.) extends **Grenander (1993)** and **Dupuis, Grenander & Miller (1998)** LDDMM (`150` LDDMM hits) to Constrained Metamorphosis. On his glioblastoma toy example (p. 150), he documents why pure diffeomorphisms failed: the target lay outside the baseline deformation orbit, requiring a growing mask / metamorphic appearance channel.
+
+Separating François's empirical toy orbit mismatch from exact topology (`L4` Specimen B), smooth diffeomorphisms preserve `beta_0` exactly, yet thin connected bridges allow small `L^2` approximation error and volume-preserving maps `diag(t, 1/t)` (`det = 1`) still permit unbounded anisotropic pinching unless **bi-Lipschitz singular-value controls (`sigma_min(D phi) >= 0.25, sigma_max(D phi) <= 4.0`)** are imposed. That bi-Lipschitz orbit wall constrains Atlas's `ViT = DiT` / Plato's Projector bridge alongside `Wall 2` (`0.6250 -> 0.2812`), `Wall 5` (`K = 2/3`), `GH3` (`91.0% -> 65.28%`), and `SA3` (`7/12` drop): crossing orbits requires explicit metamorphic residuals or chart switches (`U4`).
+
+## What We Cannot Say
+
+- `certifies_zero_unknowns: false`. Nonparametric `SST` click-budget tests (`U3`), metamorphic orbit-crossing tests (`U4`), and closed-loop `ViT = DiT` microkernel control (`U5`) remain Stage-0 (`M_0 = 1.0`).

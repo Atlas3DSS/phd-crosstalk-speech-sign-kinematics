@@ -1,0 +1,101 @@
+{
+  "schema": "atlas_nonflat_replication_prereg/v1",
+  "response_id": "SSK-004",
+  "status": "STAGE_0_PRE_REGISTERED_NOT_YET_EXECUTED",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "All five joint Stage-0 gates (U1-U5) remain unexecuted; M_0 = 1.0; B3D and computational B3E remain open-PhD voids.",
+  "target_work": {
+    "title": "Unit 4 (Bridges B3C, B3D, B3E & B3G): Dance LMA, Expressive Raqs Sharqi, Early-Film Horizon & Phoropter/LDDMM Control (Truong 2016, Lo Iacono 2019, Chen 2022, Karle 2024, Francois 2023)",
+    "lead_slug": "truong_2016_imt_expressive_gesture",
+    "pdf_url": "https://theses.hal.science/tel-01382722/document",
+    "pdf_sha256": "01dece27fbc5a552846b2ae4ba4aec885c27ca3862463bd34c95e0bf0f40d18c",
+    "pdf_pages": 211,
+    "pdf_bytes": 9872556,
+    "cluster_pdfs": [
+      {
+        "slug": "truong_2016_imt_expressive_gesture",
+        "pages": 211,
+        "bytes": 9872556,
+        "sha256": "01dece27fbc5a552846b2ae4ba4aec885c27ca3862463bd34c95e0bf0f40d18c",
+        "url": "https://theses.hal.science/tel-01382722/document"
+      },
+      {
+        "slug": "lo_iacono_2022_cardiffmet_bellydance",
+        "pages": 431,
+        "bytes": 5014248,
+        "sha256": "a0e156efd2907a659b24cb366b9d72231d84bef885cb3147289ad29617e24398",
+        "url": "https://doi.org/10.25401/cardiffmet.10095884.v1"
+      },
+      {
+        "slug": "chen_2022_uchicago_ranking",
+        "pages": 270,
+        "bytes": 3061215,
+        "sha256": "132e075f96b3ca64882e2ee4bcab570b6041646c12b7d4801475afcd99a228b9",
+        "url": "https://knowledge.uchicago.edu/record/3821"
+      },
+      {
+        "slug": "karle_2024_lille_dynamic_ranking",
+        "pages": 123,
+        "bytes": 2378727,
+        "sha256": "1852bd9a74c575b6e025e09999d0b3a142545eb89aba81050099b169004e7f6f",
+        "url": "https://theses.hal.science/tel-04767337/document"
+      },
+      {
+        "slug": "francois_2023_pariscite_lddmm",
+        "pages": 217,
+        "bytes": 133816414,
+        "sha256": "b3549c398fbfa2ffce5468313d594828f114b599b64ae688f1e35a772a08e13d",
+        "url": "https://theses.hal.science/tel-04540620/document"
+      }
+    ]
+  },
+  "inherited_nogood_range": "NG-REC-01..88",
+  "new_nogoods": [
+    "NG-REC-89",
+    "NG-REC-90",
+    "NG-REC-91",
+    "NG-REC-92"
+  ],
+  "delta_reporting_contract": {
+    "zero_fabricated_numbers": true,
+    "ville_e_value_stage0": 1.0,
+    "alpha_anytime": 0.05
+  },
+  "locked_falsification_gates": [
+    {
+      "gate_id": "U1",
+      "chapter": "Truong 2016 Ch. 5-7 pp. 127, 146, 154 vs M + TM Laban",
+      "metric": "Same-corpus 30 to 15 fps decimation F1 shift and static key-pose collision reduction",
+      "falsifies_target_if": "Same-corpus decimation from 30 to 15 fps shifts gesture/emotion F1 by <= 2.0 pp on matched subjects (falsifying frame-rate sensitivity on that corpus without establishing the cause of UTKinect's gap).",
+      "falsifies_atlas_if": "Adding dynamic TM Laban-effort fibers fails to cut static key-pose cross-category collision error by >= 25% or fails to raise F1 by >= 5.0 pp over M-only baselines."
+    },
+    {
+      "gate_id": "U2",
+      "chapter": "Lo Iacono 2019 pp. 349-350 & B3D/B3E vs BRINE-002 Floor salience",
+      "metric": "Cross-venue joint-energy salience stability across explicit-code vs implicit-affect public dance strata",
+      "falsifies_target_if": "Explicit-code and implicit-affect dances concentrate >= 80% of discriminative kinematic energy on the same single joint subset (e.g., wrists alone) invariant to venue geometry.",
+      "falsifies_atlas_if": "Unsupervised M + TM joint salience fails to separate venue-restricted travelling steps from affective style (<= 60% cross-venue stability) or emits non-Floor cultural Roof claims."
+    },
+    {
+      "gate_id": "U3",
+      "chapter": "Chen 2022 Ch. 2 pp. 11-13,22-23,27-28,33-34 & Karle 2024 p. 22 vs 1-Bit Rekoss-Disc",
+      "metric": "K=16 uniform-prior BSC(0.85) 1-bit click efficiency at matched error Pe <= 0.05 (Fano floor 9.017483, fixed n >= 10, 2*ceil(Fano)=20 vs ceil(2*Fano)=19) and nonparametric SST accuracy",
+      "falsifies_target_if": "Engineering/application test only (a tie at SNR = 2 log n cannot refute Chen's worst-case Thm 2.4.3, since two-level kappa = Delta equality is permitted): spectral ranking matches BTL MLE within <= 1.0 pp top-5 Hamming error at SNR = 2 log n or parametric BTL outperforms nonparametric SST by >= 3.0 pp on non-transitive preference sets.",
+      "falsifies_atlas_if": "Adaptive 1-bit Rekoss-disc stepping at matched error P_e <= 0.05 requires > 2.0x the finite-error Fano floor (> 18.035 expected clicks or > 20 fixed clicks [2 x ceil(Fano) = 20, vs ceil(2 x Fano) = 19] at K = 16, p = 0.85) or fails to beat random querying by >= 30% clicks under SST."
+    },
+    {
+      "gate_id": "U4",
+      "chapter": "Francois 2023 Ch. 3 p. 150 vs ViT = DiT bi-Lipschitz chart switching",
+      "metric": "Reconstruction error of bi-Lipschitz (sigma_min >= 0.25, sigma_max <= 4.0) smooth warps vs metamorphic chart switching on beta_0=1->2 splits",
+      "falsifies_target_if": "Engineering/application test only (<= 5% reconstruction error cannot refute exact topological beta_0 invariance): bi-Lipschitz (sigma_min(D phi) >= 0.25, sigma_max(D phi) <= 4.0) smooth diffeomorphic warps without appearance/metamorphic channels achieve <= 5% reconstruction error on beta_0 = 1 -> 2 topological-split benchmarks.",
+      "falsifies_atlas_if": "Chart-switching + metamorphic O(k) bridges fail to cut orbit-break error by >= 40% over bi-Lipschitz smooth warping or exceed 10% Wall 2 local tear inside single orbits."
+    },
+    {
+      "gate_id": "U5",
+      "chapter": "Two-Sided ViT = DiT Microkernel Control vs Study 1339 82.4% Tax",
+      "metric": "Closed-loop 1-bit probe wall-clock overhead and anytime Ville fidelity gain over passive warps",
+      "falsifies_target_if": "Passive open-loop fixed warps match interactive 1-bit conditional stepping within <= 2.0 pp target fidelity across >= 10 unseen distortion trajectories.",
+      "falsifies_atlas_if": "Closed-loop 1-bit probe overhead exceeds 25% wall-clock tax (vs Study 1339's 82.4%) or fails anytime Ville M_N >= 20 (alpha = 0.05) over open-loop baselines."
+    }
+  ]
+}

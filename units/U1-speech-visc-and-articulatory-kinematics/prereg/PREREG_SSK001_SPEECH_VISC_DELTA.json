@@ -1,0 +1,94 @@
+{
+  "schema": "atlas_nonflat_replication_prereg/v1",
+  "response_id": "SSK-001",
+  "status": "STAGE_0_PRE_REGISTERED_NOT_YET_EXECUTED",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "All five joint Stage-0 gates (U1-U5) remain unexecuted beyond sealed W10-12 and W10-12B silicon runs; M_0 = 1.0.",
+  "target_work": {
+    "title": "Unit 1 (Bridge B1): Dynamic Speech, VISC, Silent-Center & Articulatory Kinematics (Ratko 2021, Hind 1997, Oasa 1993, Soskuthy 2013)",
+    "lead_slug": "ratko_2023_macquarie_auseng",
+    "pdf_url": "https://figshare.mq.edu.au/articles/thesis/Articulatory_characterisation_of_vowel_length_contrasts_in_Australian_English/24167490",
+    "pdf_sha256": "4b774e0808b52f25de3ee7166dfeb992252626dea6357a7e364a6570d085277c",
+    "pdf_pages": 284,
+    "pdf_bytes": 24101924,
+    "cluster_pdfs": [
+      {
+        "slug": "ratko_2023_macquarie_auseng",
+        "pages": 284,
+        "bytes": 24101924,
+        "sha256": "4b774e0808b52f25de3ee7166dfeb992252626dea6357a7e364a6570d085277c",
+        "url": "https://figshare.mq.edu.au/articles/thesis/Articulatory_characterisation_of_vowel_length_contrasts_in_Australian_English/24167490"
+      },
+      {
+        "slug": "hind_2017_edinburgh_artphon",
+        "pages": 366,
+        "bytes": 55948284,
+        "sha256": "b0c77ca10bacf3dff82435573472529f8d08b245378f91fcda6dae3698f9e2f7",
+        "url": "https://era.ed.ac.uk/server/api/core/bitstreams/89f46533-f76d-4f77-8390-75a371df37a6/content"
+      },
+      {
+        "slug": "oasa_1993_anu_vowel_norm",
+        "pages": 275,
+        "bytes": 23984273,
+        "sha256": "ea02486e1fe25576ef2825791bd8d114a1fd6a696b930e8d877e8368db36c299",
+        "url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/96cdaea8-bb10-4e76-b156-772afd978c5e/content"
+      },
+      {
+        "slug": "soskuthy_2014_edinburgh_sound_change",
+        "pages": 277,
+        "bytes": 3158091,
+        "sha256": "eeb2760e448cae878e541a0644a5f5f132552f830cb90b928b740d1a6491cc8a",
+        "url": "https://era.ed.ac.uk/server/api/core/bitstreams/fd47e0c0-409a-48a8-b9ca-4498733bddcb/content"
+      }
+    ]
+  },
+  "inherited_nogood_range": "NG-REC-01..76",
+  "new_nogoods": [
+    "NG-REC-77",
+    "NG-REC-78",
+    "NG-REC-79",
+    "NG-REC-80"
+  ],
+  "delta_reporting_contract": {
+    "zero_fabricated_numbers": true,
+    "ville_e_value_stage0": 1.0,
+    "alpha_anytime": 0.05
+  },
+  "locked_falsification_gates": [
+    {
+      "gate_id": "U1",
+      "chapter": "Ratko 2021 Ch. 6-10 vs W10-12 gay_undershoot",
+      "metric": "EMA fast-rate stiffness vs time-compressed trajectory null and fast-rate encoder undershoot accuracy",
+      "falsifies_target_if": "Time-compressed invariant trajectories reproduce Ratko's fast-rate peak-velocity shifts within <= 5% RMS error or individual-speaker displacement collapses > 15% in both vowel classes.",
+      "falsifies_atlas_if": "Atlas-Ears-45M trails WavLM-Base+ or Whisper-small.en by > 10 pp on fast-rate gay_undershoot or fails >= 75% EMA-matched dynamic slope recovery."
+    },
+    {
+      "gate_id": "U2",
+      "chapter": "Strange 1989 vs W10-12B LibriTTS-R 4-encoder erasure",
+      "metric": "Speaker-level (N>=20) anytime Ville Silent-Center > Static-Center and nonlinear MLP DCT-0 erasure",
+      "falsifies_target_if": "Nonlinear DCT-0 erasure preserves >= 80% of DCT-1 accuracy while human/perceptual identification collapses to chance (<= 40%), breaking linear-decodability-as-representation claims.",
+      "falsifies_atlas_if": "Atlas-Ears-45M fails speaker-level Ville M_N >= 20 (alpha = 0.05) for Silent-Center > Static-Center at final readout layer L12 or degrades > 15 pp from L0 to L12."
+    },
+    {
+      "gate_id": "U3",
+      "chapter": "Oasa 1993 Ch. 5 & 9 vs Atlas Wall 2 local normalization",
+      "metric": "Unscreened vs 1/2 & 1/3 screened child-to-adult vowel normalization accuracy across N>=30 speakers",
+      "falsifies_target_if": "Removing Oasa's 21.04% screening reverses the ranking of Nearey log-mean vs Lobanov/Gerstman by > 5 pp leave-one-speaker-out accuracy.",
+      "falsifies_atlas_if": "Local-tangent O(k) normalization fails to beat Nearey log-mean by >= 3 pp on unseen child-to-adult vowel trajectories or exceeds 10% Wall-2 chart tear."
+    },
+    {
+      "gate_id": "U4",
+      "chapter": "Hind 1997 Ch. 3-4 & Ratko 2021 Ch. 8 vs W10-12B 280ms windows",
+      "metric": "Coda-masked dynamic vowel slope retention and opposing CV dependency predictions",
+      "falsifies_target_if": "Reversing Hind's head-dependent direction yields observationally equivalent CV distributions (<= 2% prediction divergence) or coda context drives > 20 pp vowel-slope drift.",
+      "falsifies_atlas_if": "W10-12B 280 ms windows lose > 15 pp DCT-1 slope accuracy once consonantal transitions are masked out."
+    },
+    {
+      "gate_id": "U5",
+      "chapter": "Soskuthy 2013 Ch. 4-6 & BRINE-002 vs Atlas frozen encoders",
+      "metric": "50-generation prototype-vs-exemplar Wasserstein dispersion gap and public accented/dysarthric M+TM accuracy",
+      "falsifies_target_if": "Prototype and exemplar dispersion models diverge by > 15% Wasserstein distance under matched functional-load pressures across >= 50 simulated generations, refuting S\u00f3skuthy's (2013 p. 11) system-level adaptive-landscape stability claim.",
+      "falsifies_atlas_if": "Frozen M + TM encoders drop > 20 pp on public accented or dysarthric vowel trajectories or incur >= 50% probe overhead."
+    }
+  ]
+}

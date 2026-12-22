@@ -1,0 +1,151 @@
+{
+  "schema": "atlas_ridge_hole_support_mask/v1",
+  "response_id": "SSK-001",
+  "target_work": "Bridge B1: Ratko (2021), Hind (1997), Oasa (1993), Soskuthy (2013) + W10-12 & W10-12B Silicon",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "Mask routes verified 4-PhD forensics and W10-12/W10-12B telemetry across five pillars without certifying unexecuted Stage-0 gates U1-U5.",
+  "tangents": {
+    "T1_STATIC_DCT0_VS_DYNAMIC_TM": {
+      "label": "Mean-Pool Time-Reversal Blindness & ker(W_DCT0) Real-Human Survival",
+      "home_essay": "essays/ESSAY_III_W1012_SILICON_SILENT_CENTER_SPLIT.md",
+      "summary": "3-point glide witness proves I(Y; M)=0 while TM hits 100%; W10-12B ker(W_DCT0) moves DCT0 near 1/3 chance (0.2552-0.3975 all layers) while DCT1 holds (0.6025-0.7280 all layers; 0.6611-0.7280 peaks, NG-REC-77)."
+    },
+    "T2_WHISPER_SILENT_CENTER_FLIP": {
+      "label": "Whisper Deep-Layer Klatt Static-Center Flip vs WavLM & Atlas-Ears",
+      "home_essay": "essays/ESSAY_III_W1012_SILICON_SILENT_CENTER_SPLIT.md",
+      "summary": "Whisper-small.en flips static>silent at L4..L12 on Klatt 600 (L6 0.6250 vs 0.9062) while WavLM holds L02..L12 (+55.20 pp L06); LibriTTS-R restores silent>static on 4/4 (NG-REC-78)."
+    },
+    "T3_RATKO_STIFFNESS_VS_UNDERSHOOT": {
+      "label": "Ratko EMA Fast-Rate Stiffness vs Temporal-Compression Confound",
+      "home_essay": "essays/ESSAY_I_ARTICULATORY_STIFFNESS_AND_UNDERSHOOT.md",
+      "summary": "Ratko (2021, 9 AusE speakers) shows fast-rate stiffness preserves displacement contrast; blind audit flags equal-shift and time-compression confounds (NG-REC-79)."
+    },
+    "T4_OASA_NONUNIFORM_NORM_SCREEN": {
+      "label": "Oasa 594-Vowel Child-Adult Non-Uniformity & 21.04% Screening Bias",
+      "home_essay": "essays/ESSAY_II_NORMALIZATION_AND_SOUND_CHANGE.md",
+      "summary": "Oasa (1993, 4F/3M/2 children) proves uniform scaling leaves residuals and Lobanov/Gerstman distort space, yet 1/3 screening drops 125/594 (21.04%, NG-REC-79)."
+    },
+    "T5_ATLAS_EARS_L12_AND_UNDERSHOOT": {
+      "label": "Atlas-Ears L12 Decay, Gay Undershoot Deficit & WavLM Superiority",
+      "home_essay": "essays/ESSAY_III_W1012_SILICON_SILENT_CENTER_SPLIT.md",
+      "summary": "Atlas-Ears-45M decays to L12 Klatt flip (0.4167 vs 0.4479) and human tie (-0.0042), trailing Whisper on gay_undershoot (M+TM 0.4167-0.6667 vs 0.7500-0.9167; mean_only 0.4583-0.7083 vs 0.7917-0.9583) and WavLM on LibriTTS-R."
+    },
+    "T6_KAGGLE_PVF_AND_VILLE_CLUSTER": {
+      "label": "3-Point Glide Proof & W10-12B Speaker-Clustered Ville E-Process",
+      "home_essay": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md",
+      "summary": "L4 verifies exact I(Y;M)=0 witness and W10-12B log10(M_239)=9.24..15.37 conditional-null bounds while flagging 20-speaker clustering for U2."
+    },
+    "T7_M97_VISC_VOID_AND_BRINE002": {
+      "label": "Indexed VISC PhD (#10 Almurashi) vs Silent-Center Void, Hind->Brentari & BRINE-002",
+      "home_essay": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md",
+      "summary": "Global 6-API sweep verifies >=1 indexed VISC PhD (#10 Almurashi 2022, plus Morrison 2006) yet 0 indexed Strange Silent-Center PhDs (NG-REC-80), Hind cites Brentari & Bosch (1990), and homonyms are disambiguated."
+    }
+  },
+  "pillars": {
+    "P1_DYNAMIC_TM_VS_DCT0": {
+      "leaf_path": "leaves/LEAF_P1_DYNAMIC_TM_VS_DCT0.md",
+      "mask": {
+        "T1_STATIC_DCT0_VS_DYNAMIC_TM": 1,
+        "T2_WHISPER_SILENT_CENTER_FLIP": 1,
+        "T3_RATKO_STIFFNESS_VS_UNDERSHOOT": 0,
+        "T4_OASA_NONUNIFORM_NORM_SCREEN": 0,
+        "T5_ATLAS_EARS_L12_AND_UNDERSHOOT": 0,
+        "T6_KAGGLE_PVF_AND_VILLE_CLUSTER": 0,
+        "T7_M97_VISC_VOID_AND_BRINE002": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Ratko",
+        "Oasa",
+        "Lobanov",
+        "Gerstman",
+        "Brentari",
+        "Gutenberg",
+        "Wiley-Blackwell"
+      ]
+    },
+    "P2_STIFFNESS_AND_NORMALIZATION": {
+      "leaf_path": "leaves/LEAF_P2_STIFFNESS_AND_NORMALIZATION.md",
+      "mask": {
+        "T1_STATIC_DCT0_VS_DYNAMIC_TM": 0,
+        "T2_WHISPER_SILENT_CENTER_FLIP": 0,
+        "T3_RATKO_STIFFNESS_VS_UNDERSHOOT": 1,
+        "T4_OASA_NONUNIFORM_NORM_SCREEN": 1,
+        "T5_ATLAS_EARS_L12_AND_UNDERSHOOT": 0,
+        "T6_KAGGLE_PVF_AND_VILLE_CLUSTER": 0,
+        "T7_M97_VISC_VOID_AND_BRINE002": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Whisper",
+        "WavLM",
+        "LibriTTS",
+        "Brentari",
+        "Gutenberg",
+        "Wiley-Blackwell",
+        "M_239"
+      ]
+    },
+    "P3_W1012_ARCHITECTURAL_SPLIT": {
+      "leaf_path": "leaves/LEAF_P3_W1012_ARCHITECTURAL_SPLIT.md",
+      "mask": {
+        "T1_STATIC_DCT0_VS_DYNAMIC_TM": 0,
+        "T2_WHISPER_SILENT_CENTER_FLIP": 1,
+        "T3_RATKO_STIFFNESS_VS_UNDERSHOOT": 0,
+        "T4_OASA_NONUNIFORM_NORM_SCREEN": 0,
+        "T5_ATLAS_EARS_L12_AND_UNDERSHOOT": 1,
+        "T6_KAGGLE_PVF_AND_VILLE_CLUSTER": 0,
+        "T7_M97_VISC_VOID_AND_BRINE002": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Ratko",
+        "Oasa",
+        "Lobanov",
+        "Gerstman",
+        "Brentari",
+        "Gutenberg",
+        "Wiley-Blackwell"
+      ]
+    },
+    "P4_KAGGLE_PVF_AND_VILLE": {
+      "leaf_path": "leaves/LEAF_P4_KAGGLE_PVF_AND_VILLE.md",
+      "mask": {
+        "T1_STATIC_DCT0_VS_DYNAMIC_TM": 1,
+        "T2_WHISPER_SILENT_CENTER_FLIP": 0,
+        "T3_RATKO_STIFFNESS_VS_UNDERSHOOT": 0,
+        "T4_OASA_NONUNIFORM_NORM_SCREEN": 0,
+        "T5_ATLAS_EARS_L12_AND_UNDERSHOOT": 0,
+        "T6_KAGGLE_PVF_AND_VILLE_CLUSTER": 1,
+        "T7_M97_VISC_VOID_AND_BRINE002": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Ratko",
+        "Oasa",
+        "Lobanov",
+        "Gerstman",
+        "Brentari",
+        "Gutenberg",
+        "Wiley-Blackwell"
+      ]
+    },
+    "P5_M97_ANCESTORS_AND_GUTENBERG": {
+      "leaf_path": "leaves/LEAF_P5_M97_ANCESTORS_AND_GUTENBERG.md",
+      "mask": {
+        "T1_STATIC_DCT0_VS_DYNAMIC_TM": 0,
+        "T2_WHISPER_SILENT_CENTER_FLIP": 0,
+        "T3_RATKO_STIFFNESS_VS_UNDERSHOOT": 0,
+        "T4_OASA_NONUNIFORM_NORM_SCREEN": 0,
+        "T5_ATLAS_EARS_L12_AND_UNDERSHOOT": 0,
+        "T6_KAGGLE_PVF_AND_VILLE_CLUSTER": 1,
+        "T7_M97_VISC_VOID_AND_BRINE002": 1
+      },
+      "forbidden_in_active_ridges": [
+        "Ratko",
+        "Oasa",
+        "Lobanov",
+        "Gerstman",
+        "Whisper",
+        "WavLM",
+        "Klatt"
+      ]
+    }
+  }
+}

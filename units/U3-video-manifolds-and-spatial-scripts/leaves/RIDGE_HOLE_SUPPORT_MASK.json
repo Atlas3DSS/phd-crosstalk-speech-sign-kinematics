@@ -1,0 +1,149 @@
+{
+  "schema": "atlas_ridge_hole_support_mask/v1",
+  "response_id": "SSK-003",
+  "target_work": "Bridges B3A & B3B: Slama (2014), Akremi (2025), Fournier (2023), Gronemeyer (2014)",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "Mask routes verified 4-PhD forensics across five pillars without certifying unexecuted Stage-0 gates U1-U5.",
+  "tangents": {
+    "T1_EUCLIDEAN_MEAN_SINGULARITY": {
+      "label": "SO(2)/SO(3) Antipodal Singularity & Oriented Grassmann/Hyperbolic Lift",
+      "home_essay": "essays/ESSAY_I_GRASSMANN_AND_HYPERBOLIC_VIDEO.md",
+      "summary": "Antipodal SO(2) (I,-I) averages to 0 and SO(3) (I_3,diag(-1,-1,1)) to rank-1; Slama lifts to oriented Grassmannian SO(n)/(SO(d)xSO(n-d)) and Akremi hyperbolic TS-HAGG-Net beats ST-Euc-Net +8.42/+6.30 pp (table arithmetic, NG-REC-85)."
+    },
+    "T2_MANIFOLD_BENCHMARK_CEILINGS": {
+      "label": "Slama -2.68 pp HON4D Gap & Akremi InHard 0.631 Ceiling",
+      "home_essay": "essays/ESSAY_I_GRASSMANN_AND_HYPERBOLIC_VIDEO.md",
+      "summary": "Slama 86.21% trails HON4D+Ddisc 88.89% on matched MSR-Action 3D (93.75% clip NN unmatched); Akremi drops to 0.631 on InHard and uses OpenPose on UAV-Gesture (NG-REC-86)."
+    },
+    "T3_EGYPTIAN_QUADRAT_CATALAN": {
+      "label": "Egyptian Cadrats (~7,000), ANRT-VEgA & Catalan 1D Flattening Ambiguity",
+      "home_essay": "essays/ESSAY_II_EGYPTIAN_QUADRATS_AND_MAYAN_BLOCKS.md",
+      "summary": "Fournier (706 pp.) critiques ANRT-VEgA typography; independently, unbracketed 1D flattening admits C_3=5 binary trees (max conditional entropy 2.321928 bits) at k=4 and C_4=14 (3.807355 bits) at k=5 (NG-REC-87)."
+    },
+    "T4_MAYAN_SPARSE_NONIDENT": {
+      "label": "Gronemeyer Classic Mayan 2D Blocks & n=9 Underdetermination",
+      "home_essay": "essays/ESSAY_II_EGYPTIAN_QUADRATS_AND_MAYAN_BLOCKS.md",
+      "summary": "Gronemeyer (738 pp.) classifies Groups 1-4 synharmonic/disharmonic spellings (pp.72-79) and proves -Vy 2INCH fails at n=9 (p. 286) with underdetermined phonemics (p. 520, NG-REC-88)."
+    },
+    "T5_ATLAS_ZERO_VIDEO_SCRIPT_SILICON": {
+      "label": "Structural Analogy vs Zero Atlas Video/Script Silicon & Wall 2/5 Tears",
+      "home_essay": "essays/ESSAY_III_STRUCTURAL_TWIN_AND_ATLAS_LIMITS.md",
+      "summary": "Shared anti-flattening analogy is not causal transfer; Atlas holds zero live video/script silicon and records Wall 2 (0.6250->0.2812) and Wall 5 (K=2/3) curvature breaks."
+    },
+    "T6_KAGGLE_PVF_SO2_AND_CATALAN": {
+      "label": "Zero-LLM SO(2)/SO(3) Singularity & Catalan Tree-Ambiguity Proofs",
+      "home_essay": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md",
+      "summary": "L4 verifies det(R_bar)=0 on SO(2), rank-1 on SO(3), and exact Catalan C_{k-1} max conditional entropy (1.000000, 2.321928, 3.807355, 5.392317 bits for k=3..6)."
+    },
+    "T7_M97_SILO_AND_BRINE002": {
+      "label": "Zero B3A<->B3B Cross-Citations, Cartan 0/4 & BRINE-002 Heritage Roofs",
+      "home_essay": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md",
+      "summary": "0/4 cross-citations between B3A and B3B, 0/4 Cartan/Stokoe/Laban/Ville; BRINE-002 keeps encodings Floor-only while Maya/Egyptian communities hold cultural Roofs."
+    }
+  },
+  "pillars": {
+    "P1_GRASSMANN_AND_HYPERBOLIC": {
+      "leaf_path": "leaves/LEAF_P1_GRASSMANN_AND_HYPERBOLIC.md",
+      "mask": {
+        "T1_EUCLIDEAN_MEAN_SINGULARITY": 1,
+        "T2_MANIFOLD_BENCHMARK_CEILINGS": 1,
+        "T3_EGYPTIAN_QUADRAT_CATALAN": 0,
+        "T4_MAYAN_SPARSE_NONIDENT": 0,
+        "T5_ATLAS_ZERO_VIDEO_SCRIPT_SILICON": 0,
+        "T6_KAGGLE_PVF_SO2_AND_CATALAN": 0,
+        "T7_M97_SILO_AND_BRINE002": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Fournier",
+        "Gronemeyer",
+        "Catalan",
+        "cadrat",
+        "Mayan",
+        "Champollion",
+        "Wall 2"
+      ]
+    },
+    "P2_QUADRAT_AND_MAYAN_2D": {
+      "leaf_path": "leaves/LEAF_P2_QUADRAT_AND_MAYAN_2D.md",
+      "mask": {
+        "T1_EUCLIDEAN_MEAN_SINGULARITY": 0,
+        "T2_MANIFOLD_BENCHMARK_CEILINGS": 0,
+        "T3_EGYPTIAN_QUADRAT_CATALAN": 1,
+        "T4_MAYAN_SPARSE_NONIDENT": 1,
+        "T5_ATLAS_ZERO_VIDEO_SCRIPT_SILICON": 0,
+        "T6_KAGGLE_PVF_SO2_AND_CATALAN": 0,
+        "T7_M97_SILO_AND_BRINE002": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Slama",
+        "Akremi",
+        "HON4D",
+        "InHard",
+        "OpenPose",
+        "Grassmann",
+        "Wall 2"
+      ]
+    },
+    "P3_BENCHMARK_AND_ATLAS_CRACKS": {
+      "leaf_path": "leaves/LEAF_P3_BENCHMARK_AND_ATLAS_CRACKS.md",
+      "mask": {
+        "T1_EUCLIDEAN_MEAN_SINGULARITY": 0,
+        "T2_MANIFOLD_BENCHMARK_CEILINGS": 1,
+        "T3_EGYPTIAN_QUADRAT_CATALAN": 0,
+        "T4_MAYAN_SPARSE_NONIDENT": 0,
+        "T5_ATLAS_ZERO_VIDEO_SCRIPT_SILICON": 1,
+        "T6_KAGGLE_PVF_SO2_AND_CATALAN": 0,
+        "T7_M97_SILO_AND_BRINE002": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Fournier",
+        "Gronemeyer",
+        "Catalan",
+        "cadrat",
+        "Champollion",
+        "2INCH"
+      ]
+    },
+    "P4_KAGGLE_PVF_AND_CATALAN": {
+      "leaf_path": "leaves/LEAF_P4_KAGGLE_PVF_AND_CATALAN.md",
+      "mask": {
+        "T1_EUCLIDEAN_MEAN_SINGULARITY": 1,
+        "T2_MANIFOLD_BENCHMARK_CEILINGS": 0,
+        "T3_EGYPTIAN_QUADRAT_CATALAN": 0,
+        "T4_MAYAN_SPARSE_NONIDENT": 0,
+        "T5_ATLAS_ZERO_VIDEO_SCRIPT_SILICON": 0,
+        "T6_KAGGLE_PVF_SO2_AND_CATALAN": 1,
+        "T7_M97_SILO_AND_BRINE002": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Gronemeyer",
+        "HON4D",
+        "InHard",
+        "OpenPose",
+        "2INCH",
+        "Wall 2"
+      ]
+    },
+    "P5_M97_ANCESTORS_AND_BRINE002": {
+      "leaf_path": "leaves/LEAF_P5_M97_ANCESTORS_AND_BRINE002.md",
+      "mask": {
+        "T1_EUCLIDEAN_MEAN_SINGULARITY": 0,
+        "T2_MANIFOLD_BENCHMARK_CEILINGS": 0,
+        "T3_EGYPTIAN_QUADRAT_CATALAN": 0,
+        "T4_MAYAN_SPARSE_NONIDENT": 1,
+        "T5_ATLAS_ZERO_VIDEO_SCRIPT_SILICON": 0,
+        "T6_KAGGLE_PVF_SO2_AND_CATALAN": 0,
+        "T7_M97_SILO_AND_BRINE002": 1
+      },
+      "forbidden_in_active_ridges": [
+        "Slama",
+        "Akremi",
+        "HON4D",
+        "InHard",
+        "OpenPose",
+        "Wall 2",
+        "Grassmann"
+      ]
+    }
+  }
+}

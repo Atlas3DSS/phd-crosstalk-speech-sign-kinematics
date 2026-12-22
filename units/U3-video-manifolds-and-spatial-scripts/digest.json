@@ -1,0 +1,67 @@
+{
+  "schema": "atlas_phd_crosstalk_digest/v1",
+  "response_id": "SSK-003",
+  "slug": "U3-video-manifolds-and-spatial-scripts",
+  "target": "Bridges B3A & B3B: Slama (2014), Akremi (2025), Fournier (2023), Gronemeyer (2014)",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "All five joint Stage-0 gates (U1-U5) remain unexecuted; zero live video or script silicon has been run.",
+  "attention_policy": {
+    "l0_max_words": 280,
+    "essay_max_words": 1500,
+    "essay_attn_strip_words": [
+      70,
+      140
+    ],
+    "leaf_max_words": 500
+  },
+  "preregistration": "prereg/PREREG_SSK003_VIDEO_SCRIPT_DELTA.json",
+  "ridge_hole_support_mask": "leaves/RIDGE_HOLE_SUPPORT_MASK.json",
+  "layers": [
+    {
+      "level": "L0",
+      "path": "layers/L0_elevator.md"
+    },
+    {
+      "level": "L1",
+      "path": "layers/L1_video_script_slide_box.md"
+    },
+    {
+      "level": "L2",
+      "path": "layers/L2_literature_crosswalk.md"
+    },
+    {
+      "level": "L3",
+      "path": "layers/L3_adversarial_conflict_board.md"
+    },
+    {
+      "level": "L4",
+      "path": "layers/L4_kaggle_pvf_gutenberg_bridge.md"
+    },
+    {
+      "level": "L5",
+      "path": "layers/L5_primary_proofs.md"
+    }
+  ],
+  "essays": [
+    {
+      "id": "ESSAY_I",
+      "mirrors": "Slama 2014 & Akremi 2025",
+      "path": "essays/ESSAY_I_GRASSMANN_AND_HYPERBOLIC_VIDEO.md"
+    },
+    {
+      "id": "ESSAY_II",
+      "mirrors": "Fournier 2023 & Gronemeyer 2014",
+      "path": "essays/ESSAY_II_EGYPTIAN_QUADRATS_AND_MAYAN_BLOCKS.md"
+    },
+    {
+      "id": "ESSAY_III",
+      "mirrors": "Cross-Bridge Twin & Atlas Limits",
+      "path": "essays/ESSAY_III_STRUCTURAL_TWIN_AND_ATLAS_LIMITS.md"
+    },
+    {
+      "id": "ESSAY_IV",
+      "mirrors": "Mutual Critique & Stage-0 Prereg U1-U5",
+      "path": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md"
+    }
+  ]
+}

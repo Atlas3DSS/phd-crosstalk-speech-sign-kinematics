@@ -1,0 +1,20 @@
+# L3 Adversarial Conflict Board: 6 Mutually Blind Panels (`SSK-003`)
+
+**Links:** [L2 Crosswalk](L2_literature_crosswalk.md) · [L4 Kaggle & Gutenberg](L4_kaggle_pvf_gutenberg_bridge.md) · [Essay IV](../essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md)
+
+## Attention-Window Summary (87 words)
+
+Six mutually blind cross-provider panels (3 antigravity + 3 codex; 330-468 words each, archived mode 0400 with SHA-256 receipts) independently audited both the four SSK-003 dissertations and Atlas's geometric framework. Panels converged on four sharp tensions: Slama's -2.68 pp deficit behind HON4D+Ddisc and subject-level statistical uncertainty, Akremi's InHard collapse (0.631) and OpenPose dependence, the danger of conflating structural analogy between 2D scripts and 5-parameter sign with causal equivalence, and Atlas's lack of live video or epigraphic silicon alongside Wall 2 and Wall 5 curvature tears.
+
+| Conflict ID | Panel Origin | Exact Claim Under Fire | Counter-Evidence & Asymmetric Crack | Resolution & Stage-0 Gate |
+|---|---|---|---|---|
+| **C-SSK3-01** | `flea_A2` (`codex`) vs `flea_A1` (`antigravity`) | Slama's (`2014`) Grassmann `G_{n,d}` representation universally dominates Euclidean 3D action baselines. | Table 6.2 (p. 162, `Ψ` angle, first `5` actors train / last `5` test) shows `86.21%` trails `HON4D+Ddisc` (`88.89%`) by `-2.68 pp`; the `93.75%` clip NN score (p. 102) is unmatched, and hypothetically even an `8-2` subject split yields two-sided exact sign-test `p = 0.1094`. | Scoped Grassmann wins strictly to matched protocols; subject-level paired test locked in `U2`. |
+| **C-SSK3-02** | `flea_A2` (`codex`) + `critic_ortho` (`codex`) | Akremi's (`2025`) hyperbolic `TS-HAGG-Net` solves real-world 3D action geometry. | Table 5.2 (`+8.42 pp` `UAV-Human`, `+6.30 pp` `DHG-14`) omits multi-seed CIs, `UAV-Gesture` inherits `OpenPose` 2D-to-3D noise (p. 118), and online `InHard` drops to `0.631` acc (`0.661` F1, Table 3.11 p. 74). | Multi-seed, tracker-perturbed robustness locked into `U1` and `U2`. |
+| **C-SSK3-03** | `flea_B2` (`antigravity`) + `critic_ortho` (`codex`) | Egyptian quadrats (`Fournier`) and Maya glyph blocks (`Gronemeyer`) prove a shared mathematical mechanism with `M + TM` video/sign manifolds. | Structural analogy (2D spatial composition vs 1D flattening) is NOT demonstrated causal equivalence; Gronemeyer (`p. 286`, `n = 9`) proves epigraphic corpora suffer severe small-sample non-identifiability (`p. 520`). | Demoted cross-modal link to an explicit falsifiable representation test (`NG-REC-87`, `NG-REC-88`, `U3`, `U4`). |
+| **C-SSK3-04** | `flea_B2` (`antigravity`) + `critic_ortho` (`antigravity`) | Atlas's `local-tangent O(k)` bridges beat global maps across video and spatial scripts. | Atlas currently has **zero** live video-skeleton or 2D-script silicon runs; its own `Wall 2` local SVD tears (`0.6250 -> 0.2812`), `Wall 5` crosses zero at `K=2/3`, and `W10-12B` is speech-only. | Conceded `S=0`: Atlas video/script gains remain unverified until `U1-U4`. |
+| **C-SSK3-05** | `critic_ortho` (`antigravity` & `codex`) | `1D` typographic flattening (degree-zero Unicode streams) always causes `>= log2(C_{k-1})` bits of loss. | `log2(C_{k-1})` is the **log-cardinality / maximum conditional entropy** under a uniform distribution over binary trees—a deterministic grammar yields `0` conditional entropy, and explicit grouping operators (`:`/`*`) restore exact trees (`L4` Specimen B). | Precisely scoped Catalan bound as max conditional entropy, separate from Fournier's typographic evidence (`NG-REC-87`, `U3`). |
+| **C-SSK3-06** | All `6/6` panels | Geometric/epigraphic encodings authorize automated cultural interpretation of Egyptian or Classic Mayan heritage. | `BRINE-002` restricts geometric and orthographic statistics to Floor-only metadata while living Maya, Egyptian, and scholarly communities retain interpretive Roofs. | Enforced `BRINE-002` across `U3-U5`. |
+
+## What We Cannot Say
+
+- `certifies_zero_unknowns: false`. `6/6` panels record independent cross-provider critiques (`330–468` words each) rather than six-way consensus; `U1-U5` await execution.

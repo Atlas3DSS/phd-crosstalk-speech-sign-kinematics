@@ -1,0 +1,108 @@
+{
+  "schema": "atlas_nonflat_replication_prereg/v1",
+  "response_id": "SSK-002",
+  "status": "STAGE_0_PRE_REGISTERED_NOT_YET_EXECUTED",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "All five joint Stage-0 gates (U1-U5) remain unexecuted; M_0 = 1.0; zero private clinical or Auslan logs were touched.",
+  "target_work": {
+    "title": "Unit 2 (Bridges B2 & B3F): Sign Language Phonology, Auslan, Kata Kolok, OGS, NGT, BSL/LSF & Sign Gaze (Hodge 2013, Gray 2012, Breau 2020, Lackner 2013, Ten Holt 2010, Bull 2023)",
+    "lead_slug": "hodge_2014_macquarie_auslan",
+    "pdf_url": "https://figshare.mq.edu.au/articles/thesis/Patterns_from_a_signed_language_corpus_clause-like_units_in_Auslan_Australian_sign_language_/19442855",
+    "pdf_sha256": "70fd5bdb9859433c7684b76a68e427443289415124f40206222c489270323f3c",
+    "pdf_pages": 260,
+    "pdf_bytes": 5256930,
+    "cluster_pdfs": [
+      {
+        "slug": "hodge_2014_macquarie_auslan",
+        "pages": 260,
+        "bytes": 5256930,
+        "sha256": "70fd5bdb9859433c7684b76a68e427443289415124f40206222c489270323f3c",
+        "url": "https://figshare.mq.edu.au/articles/thesis/Patterns_from_a_signed_language_corpus_clause-like_units_in_Auslan_Australian_sign_language_/19442855"
+      },
+      {
+        "slug": "gray_2013_macquarie_auslan_aspect",
+        "pages": 469,
+        "bytes": 32980332,
+        "sha256": "e68b3c6a70c43054f2c484eeaa077cb5290fb39c5e96500ab3e451755a150a50",
+        "url": "https://figshare.mq.edu.au/articles/thesis/Aspect_marking_in_Australian_Sign_Language_a_process_of_gestural_verb_modification/19432802"
+      },
+      {
+        "slug": "breau_2020_bengkala_kata_kolok",
+        "pages": 130,
+        "bytes": 1154453,
+        "sha256": "d941ffe3e48b88dba82e33e7134f795ab72a9d1db2e60f0957172182e75a71f3",
+        "url": "https://iris.uniroma1.it/bitstream/11573/1463507/1/Tesi_dottorato_Breau.pdf"
+      },
+      {
+        "slug": "lackner_2013_graz_ogs_nmf",
+        "pages": 415,
+        "bytes": 4864608,
+        "sha256": "42f52447204546351e2478587aedc74b394e3784917d961da3f02a190476788e",
+        "url": "https://unipub.uni-graz.at/obvugrhs/content/titleinfo/233592/full.pdf"
+      },
+      {
+        "slug": "ten_holt_2010_tudelft_slr",
+        "pages": 208,
+        "bytes": 29078370,
+        "sha256": "d3da5942faf1464a6f1c675bac8932404817b29ee87130a7c5cecf86ff736206",
+        "url": "https://repository.tudelft.nl/file/File_32e9b9c7-c486-4c6e-9db3-0b38e2b115b7"
+      },
+      {
+        "slug": "bull_2023_saclay_sign_subtitles",
+        "pages": 173,
+        "bytes": 53588033,
+        "sha256": "1abfd84182eed103dc0fa0813454275a0a945f3d2d86d0ecfb97daffdabaf009",
+        "url": "https://theses.hal.science/tel-04055873/document"
+      }
+    ]
+  },
+  "inherited_nogood_range": "NG-REC-01..80",
+  "new_nogoods": [
+    "NG-REC-81",
+    "NG-REC-82",
+    "NG-REC-83",
+    "NG-REC-84"
+  ],
+  "delta_reporting_contract": {
+    "zero_fabricated_numbers": true,
+    "ville_e_value_stage0": 1.0,
+    "alpha_anytime": 0.05
+  },
+  "locked_falsification_gates": [
+    {
+      "gate_id": "U1",
+      "chapter": "Hodge 2013 Ch. 5 & Gray 2012 Ch. 9 vs Atlas segmentation windows",
+      "metric": "Retelling-clustered CLU disagreement and +-50 ms boundary perturbation on TM dynamic sign classification",
+      "falsifies_target_if": "Excluding boundary-delineation disputes reduces Hodge-style CLU disagreement below 10% across >= 20 retellings or discrete aspectual templates predict >= 90% of Auslan AVM tokens without depicting-verb parameters.",
+      "falsifies_atlas_if": "Shifting temporal segmentation windows by +- 50 ms degrades TM dynamic classification by > 15 pp or retelling-clustered Ville wealth fails M_N >= 20 (alpha = 0.05)."
+    },
+    {
+      "gate_id": "U2",
+      "chapter": "Lackner 2013 Ch. 3 & 5-7 vs Atlas multi-channel Floor fusion",
+      "metric": "Leave-signer-out F1 on manual-only vs manual+non-manual (E) negation/conditional benchmarks",
+      "falsifies_target_if": "Manual-only [H, O, L, M] trajectories achieve >= 85% polarity accuracy on non-manual-only \u00d6GS/BSL minimal-pair negation clips without head or torso cues.",
+      "falsifies_atlas_if": "Adding non-manual kinematics (E) fails to improve leave-signer-out F1 by >= 3.0 pp over best single stream or triggers Wall-5 adapter interference > 0."
+    },
+    {
+      "gate_id": "U3",
+      "chapter": "Ten Holt 2010 Ch. 2-3 vs Atlas joint M + TM ablation",
+      "metric": "Groups I-II handshape-dependent vs Group III sign accuracy under M-only, TM-only, and joint M+TM pose ablations",
+      "falsifies_target_if": "Motion-and-location-only features exceed 75% accuracy on handshape-dependent signs (Ten Holt Groups I-II analog) without handshape or orientation.",
+      "falsifies_atlas_if": "Joint M + TM fails to outperform both M-only and TM-only ablations by >= 5.0 pp across both Groups I-II and Group III sign strata."
+    },
+    {
+      "gate_id": "U4",
+      "chapter": "Bull 2023 Ch. 5 BSL-1K_aligned Table 5.9 vs Atlas unseen-signer alignment",
+      "metric": "Multi-episode (>=10) unseen-signer + unseen-genre F1@0.50 over S+ audio baseline on public BOBSL/MEDIAPI-RGB",
+      "falsifies_target_if": "Multi-episode SAT beats S+ audio by >= 10.0 pp F1@0.50 across >= 10 unseen-signer + unseen-genre episodes (proving BSL-1K_aligned Table 5.9's +0.56 pp was a single-episode artifact).",
+      "falsifies_atlas_if": "M + TM dynamic alignment fails to beat S+ audio by >= 5.0 pp F1@0.50 on unseen signer + unseen genre (vs +0.56 pp) or drops > 10 pp under signer shift."
+    },
+    {
+      "gate_id": "U5",
+      "chapter": "Breau 2020 & Muir & Richardson 2005 vs Atlas gaze n-gon",
+      "metric": "Empirical gaze fixation anchor distribution and 1-bit query-budget reduction under BRINE-002 Floor-only reporting",
+      "falsifies_target_if": "Human gaze fixations on public fluent signing concentrate >= 40% of fixations on moving hands rather than the face/upper-chest anchor, refuting Muir & Richardson (2005).",
+      "falsifies_atlas_if": "Gaze-weighted kinematic graphs fail to cut 1-bit query budget by >= 20% vs uniform joint grids or violate BRINE-002 Floor-only reporting."
+    }
+  ]
+}

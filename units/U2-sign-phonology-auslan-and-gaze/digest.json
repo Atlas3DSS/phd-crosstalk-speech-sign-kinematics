@@ -1,0 +1,67 @@
+{
+  "schema": "atlas_phd_crosstalk_digest/v1",
+  "response_id": "SSK-002",
+  "slug": "U2-sign-phonology-auslan-and-gaze",
+  "target": "Bridges B2 & B3F: Hodge (2013), Gray (2012), Breau (2020), Lackner (2013), Ten Holt (2010), Bull (2023)",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "All five joint Stage-0 gates (U1-U5) remain unexecuted; zero private clinical or Auslan logs were touched.",
+  "attention_policy": {
+    "l0_max_words": 280,
+    "essay_max_words": 1500,
+    "essay_attn_strip_words": [
+      70,
+      140
+    ],
+    "leaf_max_words": 500
+  },
+  "preregistration": "prereg/PREREG_SSK002_SIGN_GAZE_DELTA.json",
+  "ridge_hole_support_mask": "leaves/RIDGE_HOLE_SUPPORT_MASK.json",
+  "layers": [
+    {
+      "level": "L0",
+      "path": "layers/L0_elevator.md"
+    },
+    {
+      "level": "L1",
+      "path": "layers/L1_sign_gaze_slide_box.md"
+    },
+    {
+      "level": "L2",
+      "path": "layers/L2_literature_crosswalk.md"
+    },
+    {
+      "level": "L3",
+      "path": "layers/L3_adversarial_conflict_board.md"
+    },
+    {
+      "level": "L4",
+      "path": "layers/L4_kaggle_pvf_gutenberg_bridge.md"
+    },
+    {
+      "level": "L5",
+      "path": "layers/L5_primary_proofs.md"
+    }
+  ],
+  "essays": [
+    {
+      "id": "ESSAY_I",
+      "mirrors": "Hodge 2013 & Gray 2012",
+      "path": "essays/ESSAY_I_AUSLAN_COMPOSITE_AND_ASPECT.md"
+    },
+    {
+      "id": "ESSAY_II",
+      "mirrors": "Breau 2020 & Lackner 2013",
+      "path": "essays/ESSAY_II_KATA_KOLOK_AND_OGS_NMF.md"
+    },
+    {
+      "id": "ESSAY_III",
+      "mirrors": "Ten Holt 2010 & Bull 2023",
+      "path": "essays/ESSAY_III_NGT_STROKE_AND_BSL_COLLAPSE.md"
+    },
+    {
+      "id": "ESSAY_IV",
+      "mirrors": "Mutual Critique & Stage-0 Prereg U1-U5",
+      "path": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md"
+    }
+  ]
+}

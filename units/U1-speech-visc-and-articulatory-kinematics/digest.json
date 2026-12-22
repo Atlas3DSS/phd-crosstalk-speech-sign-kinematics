@@ -1,0 +1,67 @@
+{
+  "schema": "atlas_phd_crosstalk_digest/v1",
+  "response_id": "SSK-001",
+  "slug": "U1-speech-visc-and-articulatory-kinematics",
+  "target": "Bridge B1: Ratko (2021 Macquarie), Hind (1997 Edinburgh), Oasa (1993 ANU), Soskuthy (2013 Edinburgh) + W10-12 & W10-12B Silicon",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "All five joint Stage-0 gates (U1-U5) remain unexecuted beyond sealed W10-12 and W10-12B telemetry.",
+  "attention_policy": {
+    "l0_max_words": 280,
+    "essay_max_words": 1500,
+    "essay_attn_strip_words": [
+      70,
+      140
+    ],
+    "leaf_max_words": 500
+  },
+  "preregistration": "prereg/PREREG_SSK001_SPEECH_VISC_DELTA.json",
+  "ridge_hole_support_mask": "leaves/RIDGE_HOLE_SUPPORT_MASK.json",
+  "layers": [
+    {
+      "level": "L0",
+      "path": "layers/L0_elevator.md"
+    },
+    {
+      "level": "L1",
+      "path": "layers/L1_speech_visc_slide_box.md"
+    },
+    {
+      "level": "L2",
+      "path": "layers/L2_literature_crosswalk.md"
+    },
+    {
+      "level": "L3",
+      "path": "layers/L3_adversarial_conflict_board.md"
+    },
+    {
+      "level": "L4",
+      "path": "layers/L4_kaggle_pvf_gutenberg_bridge.md"
+    },
+    {
+      "level": "L5",
+      "path": "layers/L5_primary_proofs.md"
+    }
+  ],
+  "essays": [
+    {
+      "id": "ESSAY_I",
+      "mirrors": "Ratko 2021 & Hind 1997",
+      "path": "essays/ESSAY_I_ARTICULATORY_STIFFNESS_AND_UNDERSHOOT.md"
+    },
+    {
+      "id": "ESSAY_II",
+      "mirrors": "Oasa 1993 & Soskuthy 2013",
+      "path": "essays/ESSAY_II_NORMALIZATION_AND_SOUND_CHANGE.md"
+    },
+    {
+      "id": "ESSAY_III",
+      "mirrors": "W10-12 & W10-12B Live Silicon",
+      "path": "essays/ESSAY_III_W1012_SILICON_SILENT_CENTER_SPLIT.md"
+    },
+    {
+      "id": "ESSAY_IV",
+      "mirrors": "Mutual Critique & Stage-0 Prereg U1-U5",
+      "path": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md"
+    }
+  ]
+}

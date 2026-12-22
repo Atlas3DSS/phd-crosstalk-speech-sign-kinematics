@@ -1,0 +1,149 @@
+{
+  "schema": "atlas_ridge_hole_support_mask/v1",
+  "response_id": "SSK-002",
+  "target_work": "Bridges B2 & B3F: Hodge (2013), Gray (2012), Breau (2020), Lackner (2013), Ten Holt (2010), Bull (2023)",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "Mask routes verified 6-PhD forensics across five pillars without certifying unexecuted Stage-0 gates U1-U5.",
+  "tangents": {
+    "T1_NMF_MANUAL_ZERO_INFO": {
+      "label": "\u00d6GS Non-Manual Grammar & Manual-Only Zero-Information Bound",
+      "home_essay": "essays/ESSAY_II_KATA_KOLOK_AND_OGS_NMF.md",
+      "summary": "Lackner (2013, 13 \u00d6GS signers) shows head/torso code negation (mostly co-occurring with manual negators p.79 plus non-manual-only clauses p.81), conditionals, space, modality; constructed balanced minimal-pair witness I(Y; Manual)=0 (NG-REC-81)."
+    },
+    "T2_AUSLAN_CLU_AND_ASPECT": {
+      "label": "Auslan Composite CLU Disagreement (23.29%) & Gestural AVM",
+      "home_essay": "essays/ESSAY_I_AUSLAN_COMPOSITE_AND_ASPECT.md",
+      "summary": "Hodge (2013, 34/146 = 23.29%, all-Embed removed 22/113 = 19.47%, ~50% boundary) & Gray (2012, metaphoric double mapping) refute discrete gloss inflection (NG-REC-82)."
+    },
+    "T3_NGT_STROKE_VS_OCCLUSION": {
+      "label": "Ten Holt Ch. 2 Stroke Dominance vs Ch. 3 Handshape Necessity",
+      "home_essay": "essays/ESSAY_III_NGT_STROKE_AND_BSL_COLLAPSE.md",
+      "summary": "Ch. 2 (27 NGT users) splits P+/S/S+ from P/R, yet Ch. 3 Table 3.3 proves Groups I-II fail without handshape despite 3/5 and 4/9 path signs and unmodified isolated signs hit 42% error (NG-REC-81)."
+    },
+    "T4_BSL_UNSEEN_SIGNER_COLLAPSE": {
+      "label": "Bull BSL-1K_aligned Table 5.9 Unseen-Signer + Unseen-Genre Collapse (+0.56 pp)",
+      "home_essay": "essays/ESSAY_III_NGT_STROKE_AND_BSL_COLLAPSE.md",
+      "summary": "Verified sign PhD matched by B3F gaze query (27 B2-cap-B3F in raw union): SAT F1@0.50 drops +17.16/+18.28 pp -> +0.56 pp on unseen signer+genre (4 test episodes, 1/cell confound); Atlas has zero sign silicon (NG-REC-83)."
+    },
+    "T5_VILLE_CLU_AND_ZERO_INFO_PVF": {
+      "label": "Zero-LLM 5-Param Witness & Hodge Anytime Ville Bet Sensitivity",
+      "home_essay": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md",
+      "summary": "L4 verifies exact I(Y; H,O,L,M)=0 specimen and Hodge terminal M_146 = 27.3892 > 20 at lam=0.5 vs 15.0924 < 20 at lam=1.0 (order-dependent: 5 early hits reach 1.85^5=21.67) against p_0=0.15."
+    },
+    "T6_BRINE002_KATA_KOLOK_ROOFS": {
+      "label": "Breau Bengkala Kata Kolok Sovereignty & BRINE-002 Floor-vs-Roof",
+      "home_essay": "essays/ESSAY_II_KATA_KOLOK_AND_OGS_NMF.md",
+      "summary": "Breau (2020, 6 mo, 30 interviews) refutes Western disability-vs-difference Roofs; telemetry stays strictly public Floor-only (NG-REC-84)."
+    },
+    "T7_B3F_GAZE_VOID_AND_M97": {
+      "label": "Reconciled B3F Gaze Corpus (29 Post-#303, 0 Dance Eye-Tracking, Yarbus 0/19, Muir 1/19)",
+      "home_essay": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md",
+      "summary": "Raw-batch union reconciles 28/303 dual-bridge records (27 B2-cap-B3F; B3F=30->29 post-#303; 0 dance eye-tracking); Ten Holt p.194 uniquely cites Muir & Richardson (2005); Stokoe..Brentari 6/6."
+    }
+  },
+  "pillars": {
+    "P1_COMPOSITE_AND_NMF": {
+      "leaf_path": "leaves/LEAF_P1_COMPOSITE_AND_NMF.md",
+      "mask": {
+        "T1_NMF_MANUAL_ZERO_INFO": 1,
+        "T2_AUSLAN_CLU_AND_ASPECT": 1,
+        "T3_NGT_STROKE_VS_OCCLUSION": 0,
+        "T4_BSL_UNSEEN_SIGNER_COLLAPSE": 0,
+        "T5_VILLE_CLU_AND_ZERO_INFO_PVF": 0,
+        "T6_BRINE002_KATA_KOLOK_ROOFS": 0,
+        "T7_B3F_GAZE_VOID_AND_M97": 0
+      },
+      "forbidden_in_active_ridges": [
+        "BOBSL",
+        "MEDIAPI",
+        "Bengkala",
+        "Yarbus",
+        "Muir",
+        "M_146",
+        "Ten Holt"
+      ]
+    },
+    "P2_STROKE_AND_OCCLUSION": {
+      "leaf_path": "leaves/LEAF_P2_STROKE_AND_OCCLUSION.md",
+      "mask": {
+        "T1_NMF_MANUAL_ZERO_INFO": 1,
+        "T2_AUSLAN_CLU_AND_ASPECT": 0,
+        "T3_NGT_STROKE_VS_OCCLUSION": 1,
+        "T4_BSL_UNSEEN_SIGNER_COLLAPSE": 0,
+        "T5_VILLE_CLU_AND_ZERO_INFO_PVF": 0,
+        "T6_BRINE002_KATA_KOLOK_ROOFS": 0,
+        "T7_B3F_GAZE_VOID_AND_M97": 0
+      },
+      "forbidden_in_active_ridges": [
+        "BOBSL",
+        "MEDIAPI",
+        "Bengkala",
+        "Hodge",
+        "Gray",
+        "M_146",
+        "Yarbus"
+      ]
+    },
+    "P3_UNSEEN_SIGNER_COLLAPSE": {
+      "leaf_path": "leaves/LEAF_P3_UNSEEN_SIGNER_COLLAPSE.md",
+      "mask": {
+        "T1_NMF_MANUAL_ZERO_INFO": 0,
+        "T2_AUSLAN_CLU_AND_ASPECT": 0,
+        "T3_NGT_STROKE_VS_OCCLUSION": 1,
+        "T4_BSL_UNSEEN_SIGNER_COLLAPSE": 1,
+        "T5_VILLE_CLU_AND_ZERO_INFO_PVF": 0,
+        "T6_BRINE002_KATA_KOLOK_ROOFS": 0,
+        "T7_B3F_GAZE_VOID_AND_M97": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Bengkala",
+        "Hodge",
+        "Gray",
+        "Lackner",
+        "M_146",
+        "Yarbus",
+        "Muir"
+      ]
+    },
+    "P4_KAGGLE_PVF_AND_VILLE": {
+      "leaf_path": "leaves/LEAF_P4_KAGGLE_PVF_AND_VILLE.md",
+      "mask": {
+        "T1_NMF_MANUAL_ZERO_INFO": 0,
+        "T2_AUSLAN_CLU_AND_ASPECT": 1,
+        "T3_NGT_STROKE_VS_OCCLUSION": 0,
+        "T4_BSL_UNSEEN_SIGNER_COLLAPSE": 0,
+        "T5_VILLE_CLU_AND_ZERO_INFO_PVF": 1,
+        "T6_BRINE002_KATA_KOLOK_ROOFS": 0,
+        "T7_B3F_GAZE_VOID_AND_M97": 0
+      },
+      "forbidden_in_active_ridges": [
+        "BOBSL",
+        "MEDIAPI",
+        "Bengkala",
+        "Ten Holt",
+        "Yarbus",
+        "Muir"
+      ]
+    },
+    "P5_BRINE002_AND_GAZE_VOID": {
+      "leaf_path": "leaves/LEAF_P5_BRINE002_AND_GAZE_VOID.md",
+      "mask": {
+        "T1_NMF_MANUAL_ZERO_INFO": 0,
+        "T2_AUSLAN_CLU_AND_ASPECT": 0,
+        "T3_NGT_STROKE_VS_OCCLUSION": 0,
+        "T4_BSL_UNSEEN_SIGNER_COLLAPSE": 0,
+        "T5_VILLE_CLU_AND_ZERO_INFO_PVF": 0,
+        "T6_BRINE002_KATA_KOLOK_ROOFS": 1,
+        "T7_B3F_GAZE_VOID_AND_M97": 1
+      },
+      "forbidden_in_active_ridges": [
+        "BOBSL",
+        "Hodge",
+        "Gray",
+        "Lackner",
+        "M_146",
+        "Fourier"
+      ]
+    }
+  }
+}

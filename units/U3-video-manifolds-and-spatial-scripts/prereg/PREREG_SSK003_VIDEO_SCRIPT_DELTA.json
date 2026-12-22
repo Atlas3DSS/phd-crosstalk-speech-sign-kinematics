@@ -1,0 +1,94 @@
+{
+  "schema": "atlas_nonflat_replication_prereg/v1",
+  "response_id": "SSK-003",
+  "status": "STAGE_0_PRE_REGISTERED_NOT_YET_EXECUTED",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "All five joint Stage-0 gates (U1-U5) remain unexecuted; M_0 = 1.0; zero live video or script silicon has been run.",
+  "target_work": {
+    "title": "Unit 3 (Bridges B3A & B3B): Video Motion Manifolds & 2D Spatial Scripts (Slama 2014, Akremi 2025, Fournier 2023, Gronemeyer 2014)",
+    "lead_slug": "slama_2014_lille_geometric_motion",
+    "pdf_url": "https://hal.science/tel-01094740/document",
+    "pdf_sha256": "7fc93f7e2521fb5b689f6f54ed988ba897c03254cdf3fb9508ac6ae108b4f74f",
+    "pdf_pages": 209,
+    "pdf_bytes": 19667459,
+    "cluster_pdfs": [
+      {
+        "slug": "slama_2014_lille_geometric_motion",
+        "pages": 209,
+        "bytes": 19667459,
+        "sha256": "7fc93f7e2521fb5b689f6f54ed988ba897c03254cdf3fb9508ac6ae108b4f74f",
+        "url": "https://hal.science/tel-01094740/document"
+      },
+      {
+        "slug": "akremi_2025_saclay_manifold_gesture",
+        "pages": 148,
+        "bytes": 10119244,
+        "sha256": "b983ece666a4f6950e469f89bc217ea3b223c73d8b667a8099bf1fb539907c77",
+        "url": "https://theses.hal.science/tel-05036094/document"
+      },
+      {
+        "slug": "fournier_2023_nimes_hieroglyph_quadrat",
+        "pages": 706,
+        "bytes": 253002080,
+        "sha256": "25df561f9019d3058d45053ee85da892934ed04f142b85d17fc9e698925fa92e",
+        "url": "https://theses.hal.science/tel-05584252/document"
+      },
+      {
+        "slug": "latrobe_2023_mayan_orthography",
+        "pages": 738,
+        "bytes": 10453237,
+        "sha256": "db188ad847b832cd24b542d1b4826dbeced0ece18c0fb5b5907e0ebaeffd29bf",
+        "url": "https://doi.org/10.26181/21852843"
+      }
+    ]
+  },
+  "inherited_nogood_range": "NG-REC-01..84",
+  "new_nogoods": [
+    "NG-REC-85",
+    "NG-REC-86",
+    "NG-REC-87",
+    "NG-REC-88"
+  ],
+  "delta_reporting_contract": {
+    "zero_fabricated_numbers": true,
+    "ville_e_value_stage0": 1.0,
+    "alpha_anytime": 0.05
+  },
+  "locked_falsification_gates": [
+    {
+      "gate_id": "U1",
+      "chapter": "Akremi 2025 Ch. 5 Table 5.2 vs Atlas local-tangent O(k)",
+      "metric": "Multi-seed (>=5) hyperbolic vs Euclidean vs local O(k) accuracy under 2% keypoint jitter on DHG-14 and UAV-Human",
+      "falsifies_target_if": "Multi-seed hyperbolic TS-HAGG-Net fails to exceed Euclidean ST-Euc-Net by >= 3.0 pp on UAV-Human or degrades > 15 pp under 2% keypoint jitter.",
+      "falsifies_atlas_if": "Local-tangent O(k) trajectory charts trail TS-HAGG-Net by > 5.0 pp on DHG-14 or fail to beat Euclidean ST-Euc-Net by >= 3.0 pp on UAV-Human."
+    },
+    {
+      "gate_id": "U2",
+      "chapter": "Slama 2014 Ch. 6 Table 6.2 & Akremi 2025 Table 3.11 vs Atlas M + TM",
+      "metric": "Subject-clustered (>=10) matched MSR-Action 3D and InHard accuracy with Wall-2 tear bound",
+      "falsifies_target_if": "Grassmann G_{n,d} trails Euclidean/depth baselines (HON4D-class) across >= 70% of held-out subjects on matched MSR-Action 3D or InHard remains <= 65% accuracy after tracker denoising.",
+      "falsifies_atlas_if": "Atlas M + TM fails to beat 86.21% on matched MSR-Action 3D or fails to exceed 70.0% on InHard without violating Wall 2 tear < 10%."
+    },
+    {
+      "gate_id": "U3",
+      "chapter": "Fournier 2023 Ch. 1 & Ch. 5 vs Unbracketed 1D Tokenizers",
+      "metric": "Exact 2D quadrat parse-tree recovery and classifier-scope accuracy at k >= 4 glyphs",
+      "falsifies_target_if": "Unbracketed 1D glyph transformers recover >= 95% exact 2D quadrat parse trees at k >= 4 purely from co-occurrence priors (breaking the practical impact of Catalan 2.32 bit ambiguity).",
+      "falsifies_atlas_if": "Explicit 2D spatial-fiber embeddings fail to improve multi-glyph quadrat parsing or classifier-scope disambiguation by >= 5.0 pp over 1D baselines."
+    },
+    {
+      "gate_id": "U4",
+      "chapter": "Gronemeyer 2014 Ch. 3 p. 286 vs Anytime Ville Abstention",
+      "metric": "Rare Classic Mayan orthographic class (n <= 15) held-out accuracy and anytime Ville abstention rate",
+      "falsifies_target_if": "Pooling synharmonic/disharmonic features across Groups 1-4 yields >= 85% held-out accuracy on rare suffix classes (n <= 15) without overfitting.",
+      "falsifies_atlas_if": "Anytime Ville abstention fails to flag >= 90% of underdetermined n <= 10 classes (M_n < 20 at alpha = 0.05) or emits overconfident > 80% posterior predictions on n = 9 controls."
+    },
+    {
+      "gate_id": "U5",
+      "chapter": "Cross-Bridge Structural Twin B3A x B3B x B2 & BRINE-002",
+      "metric": "Cross-modal transfer gain and Wall-5 negative transfer check under Floor-only governance",
+      "falsifies_target_if": "Zero shared inductive bias exists (<= 0.5 pp transfer gain in either direction across matched M + TM probes), refuting structural-twin transferability.",
+      "falsifies_atlas_if": "Cross-modal multi-task fusion triggers Wall 5 negative transfer (> 3.0 pp drop on any source benchmark) or emits non-Floor cultural Roof claims."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "atlas_phd_crosstalk_digest/v1",
+  "response_id": "SSK-004",
+  "slug": "U4-dance-kinematics-early-film-and-phoropter-control",
+  "target": "Bridges B3C, B3D, B3E & B3G: Truong (2016), Lo Iacono (2019), Chen (2022), Karle (2024), Francois (2023)",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "All five joint Stage-0 gates (U1-U5) remain unexecuted; B3D and computational B3E remain verified empirical open-PhD voids.",
+  "attention_policy": {
+    "l0_max_words": 280,
+    "essay_max_words": 1500,
+    "essay_attn_strip_words": [
+      70,
+      140
+    ],
+    "leaf_max_words": 500
+  },
+  "preregistration": "prereg/PREREG_SSK004_DANCE_PHOROPTER_DELTA.json",
+  "ridge_hole_support_mask": "leaves/RIDGE_HOLE_SUPPORT_MASK.json",
+  "layers": [
+    {
+      "level": "L0",
+      "path": "layers/L0_elevator.md"
+    },
+    {
+      "level": "L1",
+      "path": "layers/L1_dance_phoropter_slide_box.md"
+    },
+    {
+      "level": "L2",
+      "path": "layers/L2_literature_crosswalk.md"
+    },
+    {
+      "level": "L3",
+      "path": "layers/L3_adversarial_conflict_board.md"
+    },
+    {
+      "level": "L4",
+      "path": "layers/L4_kaggle_pvf_gutenberg_bridge.md"
+    },
+    {
+      "level": "L5",
+      "path": "layers/L5_primary_proofs.md"
+    }
+  ],
+  "essays": [
+    {
+      "id": "ESSAY_I",
+      "mirrors": "Truong 2016",
+      "path": "essays/ESSAY_I_QUANTITATIVE_LABAN_AND_SAMPLING.md"
+    },
+    {
+      "id": "ESSAY_II",
+      "mirrors": "Lo Iacono 2019 & B3D/B3E Voids",
+      "path": "essays/ESSAY_II_RAQS_SHARQI_AND_EARLY_FILM_VOID.md"
+    },
+    {
+      "id": "ESSAY_III",
+      "mirrors": "Chen 2022, Karle 2024 & Francois 2023",
+      "path": "essays/ESSAY_III_PHOROPTER_RANKING_AND_LDDMM_ORBITS.md"
+    },
+    {
+      "id": "ESSAY_IV",
+      "mirrors": "Mutual Critique & Stage-0 Prereg U1-U5",
+      "path": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md"
+    }
+  ]
+}

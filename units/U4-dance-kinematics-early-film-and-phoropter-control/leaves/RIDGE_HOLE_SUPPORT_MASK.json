@@ -1,0 +1,148 @@
+{
+  "schema": "atlas_ridge_hole_support_mask/v1",
+  "response_id": "SSK-004",
+  "target_work": "Bridges B3C, B3D, B3E & B3G: Truong (2016), Lo Iacono (2019), Chen (2022), Karle (2024), Francois (2023)",
+  "certifies_zero_unknowns": false,
+  "what_we_cannot_say": "Mask routes verified 5-PhD forensics and B3D/B3E empirical voids across five pillars without certifying unexecuted Stage-0 gates U1-U5.",
+  "tangents": {
+    "T1_LABAN_NYQUIST_AND_COLLISION": {
+      "label": "Truong Quantitative Laban LMA, 15 fps Nyquist & Probable Pose Overlap",
+      "home_essay": "essays/ESSAY_I_QUANTITATIVE_LABAN_AND_SAMPLING.md",
+      "summary": "Truong (2016, 100 raw Laban hits) flags 15 fps (7.5 Hz Nyquist) capture outside MSRC-12 (~30 fps, pp.119,127), probable cross-category key-pose overlap (p. 154), and 59.1-79.1% emotion F1 (p. 146, NG-REC-89)."
+    },
+    "T2_RAQS_SHARQI_AND_FILM_VOIDS": {
+      "label": "Lo Iacono Venue Observations & Query-Scoped B3D/B3E Voids",
+      "home_essay": "essays/ESSAY_II_RAQS_SHARQI_AND_EARLY_FILM_VOID.md",
+      "summary": "Lo Iacono (2019 pp. 349-350) notes possible venue effects on travelling steps and practitioner interview report of feel; 6-API sweep retains 0 B3D-query records (68 raw) and 0 computational contrastive explicit-vs-implicit B3E PhDs (NG-REC-92)."
+    },
+    "T3_BTL_MINIMAX_AND_SST": {
+      "label": "Chen BTL Top-k Minimax & Karle Nonparametric SST Motivation",
+      "home_essay": "essays/ESSAY_III_PHOROPTER_RANKING_AND_LDDMM_ORBITS.md",
+      "summary": "Chen (2022 p. 22 Eq. 2.12 w.h.p. MLE upper bound under np/(log n)->inf, kappa=O(1), k\u224dn, SNR->inf; Thm 2.4.3 pp. 27-28 spectral can be suboptimal for k->inf, two-level kappa=Delta ties permitted pp. 33-34; sufficient top-5 SNR>(1+eps)2log n p. 23); Karle motivates SST (Shah et al. 2016 s2.2, NG-REC-91)."
+    },
+    "T4_LDDMM_DEFORMATION_ORBIT_WALL": {
+      "label": "Francois LDDMM Orbit Mismatch & Bi-Lipschitz ViT=DiT Limits",
+      "home_essay": "essays/ESSAY_III_PHOROPTER_RANKING_AND_LDDMM_ORBITS.md",
+      "summary": "Francois (2023 p. 150, Dupuis-Grenander-Miller lineage) documents glioblastoma toy orbit mismatch (Constrained Metamorphosis); independent beta_0 invariance + bi-Lipschitz singular-value controls bound ViT=DiT (NG-REC-90)."
+    },
+    "T5_FANO_PHOROPTER_CLICK_FLOOR": {
+      "label": "Zero-LLM BSC(p) Finite-Error Fano Floor for K=16 Rekoss-Disc Stepping",
+      "home_essay": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md",
+      "summary": "L4 verifies K=16 uniform-prior BSC(0.85) stepping has C=0.390160 bits/click, idealized 4/C=10.252212, and finite-error Fano >= 9.017483 at Pe=0.05 (fixed n>=10; >= 18.642558 at p=0.75) alongside Study 1339 82.4% probe tax."
+    },
+    "T6_EARLY_FILM_ARCHIVAL_BRINE002": {
+      "label": "1894-1930 Public Archival Lineage & BRINE-002 Sovereignty",
+      "home_essay": "essays/ESSAY_II_RAQS_SHARQI_AND_EARLY_FILM_VOID.md",
+      "summary": "Edison 1894, Haddon 1898, Curtis 1914, Boas 1930, Lomax 1968/1976 tracked strictly via public bibliographic metadata; zero sacred scraping; community Roofs sovereign."
+    },
+    "T7_M97_PHOROPTER_AND_NOTATION_SILO": {
+      "label": "M97 Lexical-Proxy Audit: 0/19 Phoropter-Proxy/Eshkol/Benesh/Lomax/Ville",
+      "home_essay": "essays/ESSAY_IV_MUTUAL_CRITIQUE_AND_JOINT_TESTS.md",
+      "summary": "Lexical proxies: Laban 2/5, BTL 2/5, LDDMM 1/5, Boas 1/5 (anthropology), Riemannian 2/5 ('Riemannian sum' excluded); 0/19 Phoropter_2AFC_QUEST_Equitz proxy (Phoropter/2AFC/QUEST absent from regex), Eshkol-Wachman, Benesh, Lomax, Ville."
+    }
+  },
+  "pillars": {
+    "P1_LABAN_AND_SAMPLING": {
+      "leaf_path": "leaves/LEAF_P1_LABAN_AND_SAMPLING.md",
+      "mask": {
+        "T1_LABAN_NYQUIST_AND_COLLISION": 1,
+        "T2_RAQS_SHARQI_AND_FILM_VOIDS": 0,
+        "T3_BTL_MINIMAX_AND_SST": 0,
+        "T4_LDDMM_DEFORMATION_ORBIT_WALL": 0,
+        "T5_FANO_PHOROPTER_CLICK_FLOOR": 0,
+        "T6_EARLY_FILM_ARCHIVAL_BRINE002": 1,
+        "T7_M97_PHOROPTER_AND_NOTATION_SILO": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Chen",
+        "Karle",
+        "Francois",
+        "LDDMM",
+        "Fano",
+        "Rekoss",
+        "beta_0"
+      ]
+    },
+    "P2_RAQS_SHARQI_AND_FILM_VOID": {
+      "leaf_path": "leaves/LEAF_P2_RAQS_SHARQI_AND_FILM_VOID.md",
+      "mask": {
+        "T1_LABAN_NYQUIST_AND_COLLISION": 0,
+        "T2_RAQS_SHARQI_AND_FILM_VOIDS": 1,
+        "T3_BTL_MINIMAX_AND_SST": 0,
+        "T4_LDDMM_DEFORMATION_ORBIT_WALL": 0,
+        "T5_FANO_PHOROPTER_CLICK_FLOOR": 0,
+        "T6_EARLY_FILM_ARCHIVAL_BRINE002": 1,
+        "T7_M97_PHOROPTER_AND_NOTATION_SILO": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Chen",
+        "Karle",
+        "Francois",
+        "LDDMM",
+        "Fano",
+        "UTKinect",
+        "ORCHESTRE"
+      ]
+    },
+    "P3_PHOROPTER_BTL_AND_SST": {
+      "leaf_path": "leaves/LEAF_P3_PHOROPTER_BTL_AND_SST.md",
+      "mask": {
+        "T1_LABAN_NYQUIST_AND_COLLISION": 0,
+        "T2_RAQS_SHARQI_AND_FILM_VOIDS": 0,
+        "T3_BTL_MINIMAX_AND_SST": 1,
+        "T4_LDDMM_DEFORMATION_ORBIT_WALL": 0,
+        "T5_FANO_PHOROPTER_CLICK_FLOOR": 1,
+        "T6_EARLY_FILM_ARCHIVAL_BRINE002": 0,
+        "T7_M97_PHOROPTER_AND_NOTATION_SILO": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Truong",
+        "Lo Iacono",
+        "Francois",
+        "LDDMM",
+        "UTKinect",
+        "raqs",
+        "Haddon"
+      ]
+    },
+    "P4_LDDMM_ORBIT_AND_FANO": {
+      "leaf_path": "leaves/LEAF_P4_LDDMM_ORBIT_AND_FANO.md",
+      "mask": {
+        "T1_LABAN_NYQUIST_AND_COLLISION": 0,
+        "T2_RAQS_SHARQI_AND_FILM_VOIDS": 0,
+        "T3_BTL_MINIMAX_AND_SST": 0,
+        "T4_LDDMM_DEFORMATION_ORBIT_WALL": 1,
+        "T5_FANO_PHOROPTER_CLICK_FLOOR": 1,
+        "T6_EARLY_FILM_ARCHIVAL_BRINE002": 0,
+        "T7_M97_PHOROPTER_AND_NOTATION_SILO": 0
+      },
+      "forbidden_in_active_ridges": [
+        "Truong",
+        "Lo Iacono",
+        "UTKinect",
+        "raqs",
+        "Haddon",
+        "Lomax"
+      ]
+    },
+    "P5_M97_ANCESTORS_AND_BRINE002": {
+      "leaf_path": "leaves/LEAF_P5_M97_ANCESTORS_AND_BRINE002.md",
+      "mask": {
+        "T1_LABAN_NYQUIST_AND_COLLISION": 0,
+        "T2_RAQS_SHARQI_AND_FILM_VOIDS": 1,
+        "T3_BTL_MINIMAX_AND_SST": 0,
+        "T4_LDDMM_DEFORMATION_ORBIT_WALL": 0,
+        "T5_FANO_PHOROPTER_CLICK_FLOOR": 0,
+        "T6_EARLY_FILM_ARCHIVAL_BRINE002": 0,
+        "T7_M97_PHOROPTER_AND_NOTATION_SILO": 1
+      },
+      "forbidden_in_active_ridges": [
+        "UTKinect",
+        "ORCHESTRE",
+        "10.252212",
+        "beta_0",
+        "Study 1339"
+      ]
+    }
+  }
+}
